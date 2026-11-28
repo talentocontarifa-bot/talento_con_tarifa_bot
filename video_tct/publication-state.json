@@ -2887,5 +2887,27 @@
         "id": "neex_GtGzN8"
       }
     }
+  },
+  "61ee60a9181a882f7878c160fc3e21b7b99ea8d8876a2a47b1954e67e5d3d978": {
+    "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1870238354396228",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136227736807797",
+        "phase": "publishing",
+        "id": "18098468339484296"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

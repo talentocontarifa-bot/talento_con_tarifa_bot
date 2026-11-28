@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/chatgpt-sigue-siendo-rey-no-intocable-asi-ha-cambiado-mapa-ia-ano",
-    "link": "xataka.com/robotica-e-ia/chatgpt-sigue-siendo-rey-no-intocable-asi-ha-cambiado-mapa-ia-ano",
-    "title": "ChatGPT sigue siendo el rey, pero ya no es tan intocable: así ha cambiado el mapa de la IA en un año",
-    "date": "2026-10-17T16:00:11.474Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/agentes-ia-estan-aprendiendo-a-mejorar-su-propio-software-clave-puede-estar-predecir-sus-errores-antes-cometerlos",
     "link": "xataka.com/robotica-e-ia/agentes-ia-estan-aprendiendo-a-mejorar-su-propio-software-clave-puede-estar-predecir-sus-errores-antes-cometerlos",
     "title": "Los agentes de IA están aprendiendo a mejorar su propio software. La clave puede estar en predecir sus errores antes de cometerlos",
@@ -1398,5 +1391,12 @@
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "date": "2026-11-28T20:39:30.801Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "date": "2026-11-28T22:00:59.174Z",
+    "channel": "video_news"
   }
 ]
