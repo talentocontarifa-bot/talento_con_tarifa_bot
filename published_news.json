@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/17/ocho-estados-demandan-openai-chatgpt-seguridad-automejora",
-    "link": "wwwhatsnew.com/2026/10/17/ocho-estados-demandan-openai-chatgpt-seguridad-automejora",
-    "title": "Ocho estados de EE. UU. demandan a OpenAI por la seguridad de ChatGPT, y Arkansas pide frenar la IA que se mejora a sí misma",
-    "date": "2026-10-17T14:43:51.245Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/chatgpt-sigue-siendo-rey-no-intocable-asi-ha-cambiado-mapa-ia-ano",
     "link": "xataka.com/robotica-e-ia/chatgpt-sigue-siendo-rey-no-intocable-asi-ha-cambiado-mapa-ia-ano",
     "title": "ChatGPT sigue siendo el rey, pero ya no es tan intocable: así ha cambiado el mapa de la IA en un año",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/11/27/nueva-york-prohibe-juguetes-chatbots-ia-cinco-anos/",
     "title": "Nueva York prohíbe durante cinco años la venta de juguetes con chatbots de IA",
     "date": "2026-11-28T13:01:12.006Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "simonwillison.net/2026/nov/28/code-driven-ai-illustrations",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "date": "2026-11-28T20:39:30.801Z",
     "channel": "fb_article"
   }
 ]
