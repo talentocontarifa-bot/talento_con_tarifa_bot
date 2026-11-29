@@ -2958,5 +2958,27 @@
         "id": "kyoMn2NlEmU"
       }
     }
+  },
+  "bd51aa28cd7087216419be1f36a05f28b2ef432a01610a04ebf92e1abea737a7": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1739777070893507",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136424059807797",
+        "phase": "publishing",
+        "id": "18122155163604156"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
