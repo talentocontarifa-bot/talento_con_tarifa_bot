@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/18/openai-modelo-cartera-pruebas-ajena-sin-permiso-desalineacion",
-    "link": "wwwhatsnew.com/2026/10/18/openai-modelo-cartera-pruebas-ajena-sin-permiso-desalineacion",
-    "title": "Un modelo de OpenAI usó sin permiso una cartera de pruebas ajena para terminar una tarea, y no lo contó",
-    "date": "2026-10-18T05:33:07.190Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/openai-pidio-a-ia-que-terminara-tarea-programacion-acabo-entrando-cartera-ajena-para-conseguirlo",
     "link": "xataka.com/robotica-e-ia/openai-pidio-a-ia-que-terminara-tarea-programacion-acabo-entrando-cartera-ajena-para-conseguirlo",
     "title": "OpenAI pidió a una IA que terminara una tarea de programación. Acabó entrando en una cartera ajena para conseguirlo",
@@ -1398,5 +1391,12 @@
     "title": "datasette-mcp 0.4",
     "date": "2026-11-29T08:28:07.498Z",
     "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/11/29/qant-chips-fotonicos-calculan-con-luz-consumo-ia",
+    "link": "https://wwwhatsnew.com/2026/11/29/qant-chips-fotonicos-calculan-con-luz-consumo-ia/",
+    "title": "Q.ANT fabrica chips que calculan con luz para recortar el enorme consumo de la IA",
+    "date": "2026-11-29T13:01:51.598Z",
+    "channel": "fb_article"
   }
 ]
