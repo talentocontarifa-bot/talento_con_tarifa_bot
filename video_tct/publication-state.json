@@ -2934,5 +2934,29 @@
         "id": "VF6mecRbyYk"
       }
     }
+  },
+  "cb9c58904170486c8df4ceb65d16fe7185c666e3f23686d550b3e49a08ce9655": {
+    "source_url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2231440227747614",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18136309654807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7713508198812174337",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "kyoMn2NlEmU"
+      }
+    }
   }
 }
