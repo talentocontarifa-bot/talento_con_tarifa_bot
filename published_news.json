@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/agentes-ia-estan-aprendiendo-a-mejorar-su-propio-software-clave-puede-estar-predecir-sus-errores-antes-cometerlos",
-    "link": "xataka.com/robotica-e-ia/agentes-ia-estan-aprendiendo-a-mejorar-su-propio-software-clave-puede-estar-predecir-sus-errores-antes-cometerlos",
-    "title": "Los agentes de IA están aprendiendo a mejorar su propio software. La clave puede estar en predecir sus errores antes de cometerlos",
-    "date": "2026-10-17T17:39:14.724Z",
-    "channel": "video_news"
-  },
-  {
     "url": "genbeta.com/actualidad/google-primero-restringio-acceso-a-su-nuevo-modelo-ia-seguridad-despues-tardo-13-dias-abrirlo-al-publico",
     "link": "genbeta.com/actualidad/google-primero-restringio-acceso-a-su-nuevo-modelo-ia-seguridad-despues-tardo-13-dias-abrirlo-al-publico",
     "title": "Google primero restringió el acceso a su nuevo modelo de IA por seguridad. Después tardó 13 días en abrirlo al público",
@@ -1397,6 +1390,13 @@
     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "date": "2026-11-28T22:00:59.174Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "malspark.com/blog/malicious-gguf-models-hugging-face",
+    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "date": "2026-11-29T00:55:57.368Z",
     "channel": "video_news"
   }
 ]

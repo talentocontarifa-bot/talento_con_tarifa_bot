@@ -2909,5 +2909,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "8b716eecbb9560f2a0f09e98a75d9305dfb0a4c9846764bda680275f74ad4f83": {
+    "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "29372091209080215",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136250719807797",
+        "phase": "publishing",
+        "id": "18039191177850188"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7713391468492228614",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "VF6mecRbyYk"
+      }
+    }
   }
 }
