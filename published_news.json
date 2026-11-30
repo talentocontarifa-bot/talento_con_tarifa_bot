@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/19/ia-movil-nube-npu-privacidad-bateria",
-    "link": "wwwhatsnew.com/2026/10/19/ia-movil-nube-npu-privacidad-bateria",
-    "title": "IA en el móvil o en la nube: qué cambia para tu privacidad y tu batería",
-    "date": "2026-10-19T05:54:02.608Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/50-muertos-1-000-millones-dolares-danos-liston-que-anthropic-quiere-fijar-gobierno-pueda-frenar-modelo-ia",
     "link": "xataka.com/robotica-e-ia/50-muertos-1-000-millones-dolares-danos-liston-que-anthropic-quiere-fijar-gobierno-pueda-frenar-modelo-ia",
     "title": "50 muertos o 1.000 millones de dólares en daños: el listón que Anthropic quiere fijar para que el Gobierno pueda frenar un modelo de IA",
@@ -1398,5 +1391,12 @@
     "title": "El INE estrena un conector oficial para consultar sus datos con agentes de IA",
     "date": "2026-11-30T09:37:08.278Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
+    "link": "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
+    "title": "Gemini 4 ha dado un salto enorme en calidad. Google reconoce parte del secreto: una IA que se mejora a sí misma",
+    "date": "2026-11-30T13:12:39.959Z",
+    "channel": "fb_article"
   }
 ]
