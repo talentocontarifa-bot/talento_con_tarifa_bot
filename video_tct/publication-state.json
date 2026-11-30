@@ -3005,5 +3005,30 @@
         "id": "ChJW0nytHNY"
       }
     }
+  },
+  "a233c07bf29d6bd8d3ee9733a06f2f7c22c9c9d9dad013dffc204ef44df1cc95": {
+    "source_url": "https://wwwhatsnew.com/2026/11/30/ine-conector-mcp-oficial-agentes-ia-estadisticas/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1144563158164857",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136499329807797",
+        "phase": "publishing",
+        "id": "18110802785576709"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7713897184181389320",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "Jx2yVtkJyjw"
+      }
+    }
   }
 }
