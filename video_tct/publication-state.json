@@ -2980,5 +2980,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "05367a4ce927bb3d3939f77a1d83c36a3f36e7764e9cb342fcb950143aa46a8b": {
+    "source_url": "https://wwwhatsnew.com/2026/11/30/crear-pagina-web-ia-sin-programar-coste-aviso-legal-cookies/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2229796897631942",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136446778807797",
+        "phase": "publishing",
+        "id": "17979324891139963"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7713774905589925909",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "ChJW0nytHNY"
+      }
+    }
   }
 }
