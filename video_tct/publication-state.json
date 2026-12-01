@@ -3055,5 +3055,28 @@
         "id": "KJ1b1W9yX3Q"
       }
     }
+  },
+  "20bee8be50c82e5e19cec1aab4a8776e30844e555d54b42ac83f59354c84feb1": {
+    "source_url": "https://wwwhatsnew.com/2026/12/01/obsidian-conectores-agentes-ia-notas-sin-asistente-propio/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1480945964008745",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136677370807797",
+        "phase": "publishing",
+        "id": "18094003499247454"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "pMWxd_erlp4"
+      }
+    }
   }
 }

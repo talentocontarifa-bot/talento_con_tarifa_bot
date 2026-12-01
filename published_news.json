@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-    "link": "theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-    "title": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
-    "date": "2026-10-19T18:52:25.615Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts",
     "link": "techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts",
     "title": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/01/amazon-aws-quick-docs-sheets-slides-ofimatica-ia/",
     "title": "Amazon lanza Quick Docs, Sheets y Slides: su apuesta por una ofimática gobernada por agentes de IA",
     "date": "2026-12-01T05:21:51.982Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/01/obsidian-conectores-agentes-ia-notas-sin-asistente-propio",
+    "link": "https://wwwhatsnew.com/2026/12/01/obsidian-conectores-agentes-ia-notas-sin-asistente-propio/",
+    "title": "Obsidian no mete IA en su app: deja que sean los agentes quienes aprendan a usarla",
+    "date": "2026-12-01T09:11:54.505Z",
     "channel": "video_news"
   }
 ]
