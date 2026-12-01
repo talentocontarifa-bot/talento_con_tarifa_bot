@@ -3078,5 +3078,26 @@
         "id": "pMWxd_erlp4"
       }
     }
+  },
+  "6f74cfa2c07b9abf60b0a9573ab72f4c02259de06229feb0e8b6b2dfcb137283": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1158620986665802",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18136747615807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
