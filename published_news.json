@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts",
-    "link": "techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts",
-    "title": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts",
-    "date": "2026-10-19T20:28:33.741Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/10/19/embedded-ai-evaluators-wont-be-an-easy-solution-hugging-faces-policy-chief-says",
     "link": "techcrunch.com/2026/10/19/embedded-ai-evaluators-wont-be-an-easy-solution-hugging-faces-policy-chief-says",
     "title": "Embedded AI evaluators won’t be an easy solution, Hugging Face’s policy chief says",
@@ -1398,5 +1391,12 @@
     "title": "Obsidian no mete IA en su app: deja que sean los agentes quienes aprendan a usarla",
     "date": "2026-12-01T09:11:54.505Z",
     "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent",
+    "link": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
+    "title": "How we sped up product research 4x with our own n8n agent",
+    "date": "2026-12-01T13:03:52.988Z",
+    "channel": "fb_article"
   }
 ]
