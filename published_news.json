@@ -1,12 +1,5 @@
 [
   {
-    "url": "blog.n8n.io/n8n-nvidia-dgx-spark",
-    "link": "blog.n8n.io/n8n-nvidia-dgx-spark",
-    "title": "Run your n8n AI workflows on NVIDIA DGX Spark, with no cloud API",
-    "date": "2026-10-19T17:41:31.630Z",
-    "channel": "video_news"
-  },
-  {
     "url": "theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
     "link": "theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
     "title": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
@@ -1398,5 +1391,12 @@
     "title": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
     "date": "2026-12-01T03:18:53.864Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/01/amazon-aws-quick-docs-sheets-slides-ofimatica-ia",
+    "link": "https://wwwhatsnew.com/2026/12/01/amazon-aws-quick-docs-sheets-slides-ofimatica-ia/",
+    "title": "Amazon lanza Quick Docs, Sheets y Slides: su apuesta por una ofimática gobernada por agentes de IA",
+    "date": "2026-12-01T05:21:51.982Z",
+    "channel": "video_news"
   }
 ]
