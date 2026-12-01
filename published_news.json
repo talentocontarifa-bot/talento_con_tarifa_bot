@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/50-muertos-1-000-millones-dolares-danos-liston-que-anthropic-quiere-fijar-gobierno-pueda-frenar-modelo-ia",
-    "link": "xataka.com/robotica-e-ia/50-muertos-1-000-millones-dolares-danos-liston-que-anthropic-quiere-fijar-gobierno-pueda-frenar-modelo-ia",
-    "title": "50 muertos o 1.000 millones de dólares en daños: el listón que Anthropic quiere fijar para que el Gobierno pueda frenar un modelo de IA",
-    "date": "2026-10-19T13:00:58.822Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "blog.n8n.io/n8n-nvidia-dgx-spark",
     "link": "blog.n8n.io/n8n-nvidia-dgx-spark",
     "title": "Run your n8n AI workflows on NVIDIA DGX Spark, with no cloud API",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
     "title": "Gemini 4 ha dado un salto enorme en calidad. Google reconoce parte del secreto: una IA que se mejora a sí misma",
     "date": "2026-11-30T13:12:39.959Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
+    "link": "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
+    "title": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
+    "date": "2026-12-01T03:18:53.864Z",
     "channel": "fb_article"
   }
 ]
