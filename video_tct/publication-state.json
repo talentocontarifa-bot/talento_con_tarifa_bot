@@ -3124,5 +3124,27 @@
         "id": "muSsjLEj_v4"
       }
     }
+  },
+  "056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1777404493810638",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18136897489807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "LUzGx_aTNeo"
+      }
+    }
   }
 }
