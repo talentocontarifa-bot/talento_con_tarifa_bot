@@ -3099,5 +3099,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "33391e4108234327e00b3b69c825d4ae5c2fe084a51f19b7faae54eb1da65e46": {
+    "source_url": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1790189728753329",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136866760807797",
+        "phase": "publishing",
+        "id": "18125728388062308"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7714691561905817601",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "muSsjLEj_v4"
+      }
+    }
   }
 }
