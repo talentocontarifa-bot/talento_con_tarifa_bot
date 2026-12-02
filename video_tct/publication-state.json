@@ -3146,5 +3146,27 @@
         "id": "LUzGx_aTNeo"
       }
     }
+  },
+  "a5c309c074ba842ccccabe636c82b5004c95f1af82931f1454bf65a65b77dc7b": {
+    "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "3364061607113900",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18136943188807797",
+        "phase": "publishing",
+        "id": "17958285369294725"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

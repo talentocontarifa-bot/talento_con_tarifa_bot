@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/21/como-escribir-buenos-prompts-openai-anthropic-google",
-    "link": "wwwhatsnew.com/2026/10/21/como-escribir-buenos-prompts-openai-anthropic-google",
-    "title": "Cómo escribir buenos prompts: las técnicas en las que coinciden OpenAI, Anthropic y Google",
-    "date": "2026-10-21T05:51:38.481Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/21/modelos-ia-razonamiento-que-son-cuando-usarlos",
     "link": "wwwhatsnew.com/2026/10/21/modelos-ia-razonamiento-que-son-cuando-usarlos",
     "title": "Modelos de IA «de razonamiento»: qué son, cuánto cuestan y cuándo merece la pena dejarlos pensar",
@@ -1397,6 +1390,13 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
     "title": "OpenAI just dropped the cost of Dots by $80 a month",
     "date": "2026-12-02T16:07:59.253Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/skills-over-mcp-support-in-n8n",
+    "link": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+    "title": "Skills over MCP support in n8n",
+    "date": "2026-12-02T22:35:50.145Z",
     "channel": "video_news"
   }
 ]
