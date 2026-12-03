@@ -1,12 +1,5 @@
 [
   {
-    "url": "spanish.entrepreneur.com/tecnologia/las-empresas-estan-invirtiendo-millones-en-inteligencia-artificial-pero-hay-un-problema-que-podria-estar-frenando-los-resultados",
-    "link": "spanish.entrepreneur.com/tecnologia/las-empresas-estan-invirtiendo-millones-en-inteligencia-artificial-pero-hay-un-problema-que-podria-estar-frenando-los-resultados",
-    "title": "Las empresas están invirtiendo millones en inteligencia artificial, pero hay un problema que podría estar frenando los resultados",
-    "date": "2026-10-21T22:56:29.625Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/seguridad/como-saber-web-esta-afectada-vulnerabilidad-php-herramienta-que-openai-ha-publicado",
     "link": "xataka.com/seguridad/como-saber-web-esta-afectada-vulnerabilidad-php-herramienta-que-openai-ha-publicado",
     "title": "Cómo saber si una web está afectada por la vulnerabilidad de PHP con la herramienta que OpenAI ha publicado",
@@ -1398,5 +1391,12 @@
     "title": "n8n v3 is here - what you need to know",
     "date": "2026-12-03T15:25:23.247Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "date": "2026-12-03T17:26:41.697Z",
+    "channel": "video_news"
   }
 ]

@@ -3168,5 +3168,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "1e09a476ae1eea9e48c53d91af05c6be78b254be4d1eba9b8a242c3c2b9c6335": {
+    "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1510253954321888",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137068744807797",
+        "phase": "publishing",
+        "id": "18194346880410084"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7715129654058698758",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "YCW1K_dn4ZE"
+      }
+    }
   }
 }
