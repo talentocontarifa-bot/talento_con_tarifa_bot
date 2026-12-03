@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/21/modelos-ia-razonamiento-que-son-cuando-usarlos",
-    "link": "wwwhatsnew.com/2026/10/21/modelos-ia-razonamiento-que-son-cuando-usarlos",
-    "title": "Modelos de IA «de razonamiento»: qué son, cuánto cuestan y cuándo merece la pena dejarlos pensar",
-    "date": "2026-10-21T17:43:47.413Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/china-pone-jaque-a-anthropic-competencia-sus-modelos-amenaza-su-valoracion-antes-salir-a-bolsa",
     "link": "xataka.com/robotica-e-ia/china-pone-jaque-a-anthropic-competencia-sus-modelos-amenaza-su-valoracion-antes-salir-a-bolsa",
     "title": "China pone en jaque a Anthropic: la competencia de sus modelos amenaza su valoración antes de salir a Bolsa",
@@ -1398,5 +1391,12 @@
     "title": "Skills over MCP support in n8n",
     "date": "2026-12-02T22:35:50.145Z",
     "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows",
+    "link": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/",
+    "title": "AI Agent Lifecycle Management for Production Workflows",
+    "date": "2026-12-03T13:04:17.154Z",
+    "channel": "fb_article"
   }
 ]
