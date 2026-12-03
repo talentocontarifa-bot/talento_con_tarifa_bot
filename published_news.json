@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/china-pone-jaque-a-anthropic-competencia-sus-modelos-amenaza-su-valoracion-antes-salir-a-bolsa",
-    "link": "xataka.com/robotica-e-ia/china-pone-jaque-a-anthropic-competencia-sus-modelos-amenaza-su-valoracion-antes-salir-a-bolsa",
-    "title": "China pone en jaque a Anthropic: la competencia de sus modelos amenaza su valoración antes de salir a Bolsa",
-    "date": "2026-10-21T19:05:41.053Z",
-    "channel": "video_news"
-  },
-  {
     "url": "spanish.entrepreneur.com/tecnologia/las-empresas-estan-invirtiendo-millones-en-inteligencia-artificial-pero-hay-un-problema-que-podria-estar-frenando-los-resultados",
     "link": "spanish.entrepreneur.com/tecnologia/las-empresas-estan-invirtiendo-millones-en-inteligencia-artificial-pero-hay-un-problema-que-podria-estar-frenando-los-resultados",
     "title": "Las empresas están invirtiendo millones en inteligencia artificial, pero hay un problema que podría estar frenando los resultados",
@@ -1397,6 +1390,13 @@
     "link": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/",
     "title": "AI Agent Lifecycle Management for Production Workflows",
     "date": "2026-12-03T13:04:17.154Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/n8n-v3-is-here",
+    "link": "https://blog.n8n.io/n8n-v3-is-here/",
+    "title": "n8n v3 is here - what you need to know",
+    "date": "2026-12-03T15:25:23.247Z",
     "channel": "fb_article"
   }
 ]
