@@ -3193,5 +3193,27 @@
         "id": "YCW1K_dn4ZE"
       }
     }
+  },
+  "60c390fd4c7b2383bbaad524c2f26ba32eef3f524994685ff38a878b76667613": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2724084168044333",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137090557807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "mIZJtBdA4dM"
+      }
+    }
   }
 }
