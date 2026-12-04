@@ -1,12 +1,5 @@
 [
   {
-    "url": "talentocontarifa.lat",
-    "link": "talentocontarifa.lat",
-    "title": "MERCADO CERO MIL MILLONES",
-    "date": "2026-10-22T20:14:40.666Z",
-    "channel": "video_news"
-  },
-  {
     "url": "blog.n8n.io/self-hosted-llm",
     "link": "blog.n8n.io/self-hosted-llm",
     "title": "Self-Hosted LLM vs. Cloud APIs: How to Route Between Them",
@@ -1397,6 +1390,13 @@
     "link": "https://spanish.entrepreneur.com/tecnologia/como-hacer-que-la-ia-trabaje-para-ti-y-no-en-tu-contra",
     "title": "Cómo hacer que la IA trabaje para ti — y no en tu contra",
     "date": "2026-12-04T13:00:55.456Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/04/fecha-corte-conocimiento-ia-por-que-no-sabe-que-paso-ayer",
+    "link": "https://wwwhatsnew.com/2026/12/04/fecha-corte-conocimiento-ia-por-que-no-sabe-que-paso-ayer/",
+    "title": "Por qué la IA no sabe lo que pasó ayer: la fecha de corte de conocimiento, explicada",
+    "date": "2026-12-04T21:15:59.784Z",
     "channel": "fb_article"
   }
 ]
