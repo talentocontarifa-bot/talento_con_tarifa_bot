@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/22/que-es-rag-ia-responde-mejor-documentos",
-    "link": "wwwhatsnew.com/2026/10/22/que-es-rag-ia-responde-mejor-documentos",
-    "title": "Qué es RAG y por qué la IA responde mejor cuando le das tus documentos",
-    "date": "2026-10-22T13:01:12.286Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "blog.n8n.io/hallucination-detection-methods-for-ai-agent-workflows",
     "link": "blog.n8n.io/hallucination-detection-methods-for-ai-agent-workflows",
     "title": "Hallucination Detection Methods for AI Agent Workflows",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
     "title": "Cancelar suscripciones, hacer cola para un concierto o dar de baja el coche: el Dot de mi ChatGPT puede con cualquier recado",
     "date": "2026-12-03T20:27:49.138Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/llm-evaluation",
+    "link": "https://blog.n8n.io/llm-evaluation/",
+    "title": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+    "date": "2026-12-04T02:29:38.497Z",
     "channel": "video_news"
   }
 ]
