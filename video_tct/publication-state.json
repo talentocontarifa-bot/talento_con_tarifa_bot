@@ -3225,5 +3225,30 @@
         "phase": "processing"
       }
     }
+  },
+  "d13a51f6c99aeeedbe2180ec7ed4dfb60c926891cc3c457591bc7dad7ceb15a8": {
+    "source_url": "https://wwwhatsnew.com/2026/12/04/chatgpt-capcut-plugin-editar-videos-instrucciones-texto/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "4637367726582346",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137261377807797",
+        "phase": "publishing",
+        "id": "18122565035012883"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7715577367892346898",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "V4xEi0jjdrw"
+      }
+    }
   }
 }
