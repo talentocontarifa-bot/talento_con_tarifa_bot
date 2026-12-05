@@ -3295,5 +3295,29 @@
         "status": "requires_review"
       }
     }
+  },
+  "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a": {
+    "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1695503798773494",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137452387807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7715946077307996178",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "xF4LXzx0RwA"
+      }
+    }
   }
 }

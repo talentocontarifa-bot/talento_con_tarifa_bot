@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/servicios/amazon-cierra-puerta-a-agentes-ia-mayor-cadena-supermercados-eeuu-abre-par-par",
-    "link": "xataka.com/servicios/amazon-cierra-puerta-a-agentes-ia-mayor-cadena-supermercados-eeuu-abre-par-par",
-    "title": "Al contrario que Amazon, el mayor supermercado de EEUU permitirá a los agentes IA comprar en nombre de sus usuarios",
-    "date": "2026-10-24T05:32:53.393Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/24/recursive-flint-modelo-abierto-construido-por-ia-reclamo",
     "link": "wwwhatsnew.com/2026/10/24/recursive-flint-modelo-abierto-construido-por-ia-reclamo",
     "title": "Recursive lanza Flint, un modelo de código abierto que, según la empresa, construyó en gran parte su propia IA",
@@ -1398,5 +1391,12 @@
     "title": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
     "date": "2026-12-05T20:59:10.144Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "date": "2026-12-05T22:08:48.235Z",
+    "channel": "video_news"
   }
 ]
