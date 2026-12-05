@@ -3273,5 +3273,27 @@
         "id": "XPLtmrRr6T8"
       }
     }
+  },
+  "084a6535273271325f445b31b84cdffbf657cf1e289adf0366461d1856af6b83": {
+    "source_url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1463862089228150",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137332012807797",
+        "phase": "publishing",
+        "id": "18086332157534704"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

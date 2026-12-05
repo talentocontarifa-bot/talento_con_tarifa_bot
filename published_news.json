@@ -1,12 +1,5 @@
 [
   {
-    "url": "spanish.entrepreneur.com/noticias/los-benchmarks-de-ia-no-cuentan-toda-la-historia-esto-es-lo-que-debes-evaluar",
-    "link": "spanish.entrepreneur.com/noticias/los-benchmarks-de-ia-no-cuentan-toda-la-historia-esto-es-lo-que-debes-evaluar",
-    "title": "Los benchmarks de IA no cuentan toda la historia. Esto es lo que debes evaluar",
-    "date": "2026-10-23T17:33:00.443Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "blog.n8n.io/ai-agent-memory-how-llm-agents-manage-state-in-production",
     "link": "blog.n8n.io/ai-agent-memory-how-llm-agents-manage-state-in-production",
     "title": "AI Agent Memory: How LLM Agents Manage State in Production",
@@ -1397,6 +1390,13 @@
     "link": "https://spanish.entrepreneur.com/tecnologia/el-nuevo-dispositivo-de-meta-de-299-dolares-quiere-llevar-tu-agente-de-ia-en-el-bolsillo-esto-es-lo-que-puede-y-no-puede-hacer",
     "title": "El nuevo dispositivo de Meta de $299 dólares quiere llevar tu agente de IA en el bolsillo: esto es lo que puede y no puede hacer",
     "date": "2026-12-05T02:12:00.592Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+    "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+    "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+    "date": "2026-12-05T08:55:09.123Z",
     "channel": "video_news"
   }
 ]
