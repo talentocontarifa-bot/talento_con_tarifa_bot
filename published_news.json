@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/oct/23/kimi-k31-pro",
-    "link": "simonwillison.net/2026/oct/23/kimi-k31-pro",
-    "title": "Introducing Kimi K3.1 Pro",
-    "date": "2026-10-23T22:46:05.531Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/servicios/amazon-cierra-puerta-a-agentes-ia-mayor-cadena-supermercados-eeuu-abre-par-par",
     "link": "xataka.com/servicios/amazon-cierra-puerta-a-agentes-ia-mayor-cadena-supermercados-eeuu-abre-par-par",
     "title": "Al contrario que Amazon, el mayor supermercado de EEUU permitirá a los agentes IA comprar en nombre de sus usuarios",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
     "title": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
     "date": "2026-12-05T13:01:05.999Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+    "link": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+    "title": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
+    "date": "2026-12-05T20:59:10.144Z",
     "channel": "fb_article"
   }
 ]
