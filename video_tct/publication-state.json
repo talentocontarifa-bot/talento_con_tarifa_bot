@@ -3250,5 +3250,28 @@
         "id": "V4xEi0jjdrw"
       }
     }
+  },
+  "ca03154d6d28f1a6e66875ced9e0ef4e8d4996b3785c32468bef6e9691d1aeeb": {
+    "source_url": "https://spanish.entrepreneur.com/tecnologia/el-nuevo-dispositivo-de-meta-de-299-dolares-quiere-llevar-tu-agente-de-ia-en-el-bolsillo-esto-es-lo-que-puede-y-no-puede-hacer",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "920170304454731",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137286130807797",
+        "phase": "publishing",
+        "id": "17917177524564570"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "XPLtmrRr6T8"
+      }
+    }
   }
 }
