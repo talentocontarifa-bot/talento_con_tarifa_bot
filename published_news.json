@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats",
-    "link": "techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats",
-    "title": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
-    "date": "2026-10-24T17:47:24.146Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/10/24/all-the-ai-agents-that-can-live-in-your-text-messages",
     "link": "techcrunch.com/2026/10/24/all-the-ai-agents-that-can-live-in-your-text-messages",
     "title": "Here are the top AI agents that can live in your text messages",
@@ -1398,5 +1391,12 @@
     "title": "datasette-llm 0.2a0",
     "date": "2026-12-06T08:41:31.033Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+    "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+    "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+    "date": "2026-12-06T13:01:30.883Z",
+    "channel": "fb_article"
   }
 ]
