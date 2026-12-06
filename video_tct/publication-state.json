@@ -3342,5 +3342,29 @@
         "id": "1_u2cipbsyI"
       }
     }
+  },
+  "8ed85dc160d3041d4294d7a80252ac38bd72c59fd104027184ffce74d14d8b4c": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2610407029461001",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137627719807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7716318505120909318",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "1yrI0uMmn3c"
+      }
+    }
   }
 }

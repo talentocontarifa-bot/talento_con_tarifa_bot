@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/oct/22/donating-agent-skills",
-    "link": "simonwillison.net/2026/oct/22/donating-agent-skills",
-    "title": "Donating Agent Skills to the Agentic AI Foundation",
-    "date": "2026-10-25T05:51:34.606Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/25/vibe-coding-programar-sin-saber-herramientas-riesgos",
     "link": "wwwhatsnew.com/2026/10/25/vibe-coding-programar-sin-saber-herramientas-riesgos",
     "title": "Programar sin saber programar: qué es el «vibe coding», qué herramientas lo permiten y dónde está la trampa",
@@ -1398,5 +1391,12 @@
     "title": "Apple could build an App Store for AI agents",
     "date": "2026-12-06T21:00:35.805Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+    "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+    "title": "Otro año igual: me ha tocado organizar el amigo invisible. Aunque este año tengo ayuda: mi agente de IA",
+    "date": "2026-12-06T22:13:38.603Z",
+    "channel": "video_news"
   }
 ]
