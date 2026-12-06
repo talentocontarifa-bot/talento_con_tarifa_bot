@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/10/24/all-the-ai-agents-that-can-live-in-your-text-messages",
-    "link": "techcrunch.com/2026/10/24/all-the-ai-agents-that-can-live-in-your-text-messages",
-    "title": "Here are the top AI agents that can live in your text messages",
-    "date": "2026-10-24T22:07:00.059Z",
-    "channel": "video_news"
-  },
-  {
     "url": "simonwillison.net/2026/oct/22/donating-agent-skills",
     "link": "simonwillison.net/2026/oct/22/donating-agent-skills",
     "title": "Donating Agent Skills to the Agentic AI Foundation",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
     "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
     "date": "2026-12-06T13:01:30.883Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "title": "Apple could build an App Store for AI agents",
+    "date": "2026-12-06T21:00:35.805Z",
     "channel": "fb_article"
   }
 ]
