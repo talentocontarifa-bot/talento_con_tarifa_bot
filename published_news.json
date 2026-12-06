@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/24/recursive-flint-modelo-abierto-construido-por-ia-reclamo",
-    "link": "wwwhatsnew.com/2026/10/24/recursive-flint-modelo-abierto-construido-por-ia-reclamo",
-    "title": "Recursive lanza Flint, un modelo de código abierto que, según la empresa, construyó en gran parte su propia IA",
-    "date": "2026-10-24T16:19:32.097Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats",
     "link": "techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats",
     "title": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
@@ -1397,6 +1390,13 @@
     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "date": "2026-12-05T22:08:48.235Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "simonwillison.net/2026/dec/5/datasette-llm",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "title": "datasette-llm 0.2a0",
+    "date": "2026-12-06T08:41:31.033Z",
     "channel": "video_news"
   }
 ]

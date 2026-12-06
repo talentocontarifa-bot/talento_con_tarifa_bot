@@ -3319,5 +3319,28 @@
         "id": "xF4LXzx0RwA"
       }
     }
+  },
+  "28dabc43588392fb680bfd7b09e39151c7d153373419a0a1f4b9a25c106ef044": {
+    "source_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1153841383958772",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137519923807797",
+        "phase": "publishing",
+        "id": "17884307838546337"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "1_u2cipbsyI"
+      }
+    }
   }
 }
