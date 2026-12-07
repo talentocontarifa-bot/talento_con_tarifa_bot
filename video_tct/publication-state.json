@@ -3389,5 +3389,27 @@
         "id": "aGSsz915tSE"
       }
     }
+  },
+  "9c2a900d50a2f11e0510afb30504dc181b6ec939d80b27ccf0cd7264f83d5440": {
+    "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1144329875064316",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137695888807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "IrT-sGoR4hY"
+      }
+    }
   }
 }

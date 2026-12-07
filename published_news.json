@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/25/edad-minima-chatgpt-gemini-claude-controles-parentales",
-    "link": "wwwhatsnew.com/2026/10/25/edad-minima-chatgpt-gemini-claude-controles-parentales",
-    "title": "¿Desde qué edad se puede usar ChatGPT, Gemini o Claude? Edades mínimas y controles parentales en España",
-    "date": "2026-10-25T16:53:32.934Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/presidente-alibaba-tiene-claro-unica-forma-que-europa-alcance-soberania-tecnologica-ia-open-source",
     "link": "xataka.com/robotica-e-ia/presidente-alibaba-tiene-claro-unica-forma-que-europa-alcance-soberania-tecnologica-ia-open-source",
     "title": "Joe Tsai, presidente de Alibaba: \"La única forma de que Europa alcance la soberanía tecnológica es con la IA open source\"",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/07/hackers-china-artex-ia-ataques-cia-fbi-agricultura/",
     "title": "Funcionarios de EE. UU. señalan a hackers vinculados a China en los ataques a la CIA, el FBI y Agricultura, hechos con la herramienta de IA Artex",
     "date": "2026-12-07T01:36:41.515Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "simonwillison.net/2026/dec/7/llm-ui-smells",
+    "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "date": "2026-12-07T09:36:36.556Z",
     "channel": "video_news"
   }
 ]
