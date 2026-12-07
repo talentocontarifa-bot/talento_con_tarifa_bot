@@ -3366,5 +3366,28 @@
         "id": "1yrI0uMmn3c"
       }
     }
+  },
+  "0aef08a0f315d3a696a7ba2715cc9f1083a8b90a559a3fc42fbe3f0358e9b062": {
+    "source_url": "https://wwwhatsnew.com/2026/12/07/hackers-china-artex-ia-ataques-cia-fbi-agricultura/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2742323659534839",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137644237807797",
+        "phase": "publishing",
+        "id": "18057556826599253"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "aGSsz915tSE"
+      }
+    }
   }
 }
