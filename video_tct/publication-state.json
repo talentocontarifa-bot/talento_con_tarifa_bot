@@ -3411,5 +3411,29 @@
         "id": "IrT-sGoR4hY"
       }
     }
+  },
+  "050238aebf49c726895cda2ff6f23f65350bbc4eb02ce71757a55bf4d8a239b8": {
+    "source_url": "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1876529600204301",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137833264807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7716778233336711176",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "P-MuQb7bgx8"
+      }
+    }
   }
 }

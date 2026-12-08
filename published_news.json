@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/25/cursos-bonificados-para-empresas-avanforma-imparte-excel-e-inteligencia-artificial-para-trabajar-mejor",
-    "link": "wwwhatsnew.com/2026/10/25/cursos-bonificados-para-empresas-avanforma-imparte-excel-e-inteligencia-artificial-para-trabajar-mejor",
-    "title": "Cursos bonificados para empresas: Avanforma imparte Excel e inteligencia artificial para trabajar mejor",
-    "date": "2026-10-25T22:22:19.562Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/privacidad/dinamarca-tiene-plan-deepfakes-blindar-voz-rostro-sus-ciudadanos-ia",
     "link": "xataka.com/privacidad/dinamarca-tiene-plan-deepfakes-blindar-voz-rostro-sus-ciudadanos-ia",
     "title": "Dinamarca tiene un plan contra los deepfakes: blindar la voz y el rostro de su ciudadanía contra la IA",
@@ -1398,5 +1391,12 @@
     "title": "Skill Sync in n8n",
     "date": "2026-12-08T02:40:29.794Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/ai-agents-easy-today-costly-tomorrow",
+    "link": "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/",
+    "title": "Easy today, costly tomorrow. The risk in how you’re using AI agents.",
+    "date": "2026-12-08T03:57:10.586Z",
+    "channel": "video_news"
   }
 ]
