@@ -3435,5 +3435,28 @@
         "id": "P-MuQb7bgx8"
       }
     }
+  },
+  "3c8e42a7c31f40c7728da37702db14538ac2922d47e1c0f3b8ff92bba6578fdd": {
+    "source_url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "4690642757849208",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18137849083807797",
+        "phase": "publishing",
+        "id": "17977482684177243"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "7M1l5Uy5uXE"
+      }
+    }
   }
 }

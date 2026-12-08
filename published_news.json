@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/privacidad/dinamarca-tiene-plan-deepfakes-blindar-voz-rostro-sus-ciudadanos-ia",
-    "link": "xataka.com/privacidad/dinamarca-tiene-plan-deepfakes-blindar-voz-rostro-sus-ciudadanos-ia",
-    "title": "Dinamarca tiene un plan contra los deepfakes: blindar la voz y el rostro de su ciudadanía contra la IA",
-    "date": "2026-10-26T05:53:50.861Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked",
     "link": "techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked",
     "title": "Anthropic’s IPO filing reveals its strategy for keeping enterprise customers hooked",
@@ -1397,6 +1390,13 @@
     "link": "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/",
     "title": "Easy today, costly tomorrow. The risk in how you’re using AI agents.",
     "date": "2026-12-08T03:57:10.586Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "simonwillison.net/2026/dec/7/llm",
+    "link": "https://simonwillison.net/2026/Dec/7/llm/",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "date": "2026-12-08T06:38:20.757Z",
     "channel": "video_news"
   }
 ]
