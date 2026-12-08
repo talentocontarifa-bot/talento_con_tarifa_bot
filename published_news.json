@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked",
-    "link": "techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked",
-    "title": "Anthropic’s IPO filing reveals its strategy for keeping enterprise customers hooked",
-    "date": "2026-10-26T18:54:32.401Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/26/deloitte-australia-occidental-informe-ia-reembolso-chatgpt",
     "link": "wwwhatsnew.com/2026/10/26/deloitte-australia-occidental-informe-ia-reembolso-chatgpt",
     "title": "Deloitte certificó por escrito que no usó IA para redactar un informe, y el PDF lleva incrustado un enlace sacado de ChatGPT",
@@ -1397,6 +1390,13 @@
     "link": "https://simonwillison.net/2026/Dec/7/llm/",
     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
     "date": "2026-12-08T06:38:20.757Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026",
+    "link": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
+    "title": "What 1.7million builders taught us about automation at work in 2026",
+    "date": "2026-12-08T11:48:00.718Z",
     "channel": "video_news"
   }
 ]

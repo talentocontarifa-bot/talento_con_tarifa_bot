@@ -3458,5 +3458,26 @@
         "id": "7M1l5Uy5uXE"
       }
     }
+  },
+  "cd7ddc2c722fbc92b976038a11e7e659430502fda37343d01e9f411542dfa405": {
+    "source_url": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1651332379804288",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137883103807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
