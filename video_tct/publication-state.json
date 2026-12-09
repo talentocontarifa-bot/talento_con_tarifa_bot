@@ -3525,5 +3525,27 @@
         "id": "tHQvgSKWn2A"
       }
     }
+  },
+  "92e6d75cfd5d23e4c04c82cd7122114f9a75f9a43ec681655256918b9b292521": {
+    "source_url": "https://www.xataka.com/seguridad/han-prohibido-matematicas-anthropic-prohibe-usar-claude-para-investigar-como-romper-cifrado-internet",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1484985013739260",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138056284807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "XFpPlUh7RGE"
+      }
+    }
   }
 }
