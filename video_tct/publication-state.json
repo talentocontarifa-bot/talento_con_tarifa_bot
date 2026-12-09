@@ -3479,5 +3479,26 @@
         "status": "requires_review"
       }
     }
+  },
+  "1777d0c88df5f7aea51aeb7600f40038e1455fc1c19607ea7a7ddc7665bb661b": {
+    "source_url": "https://wwwhatsnew.com/2026/12/08/openai-conjetura-poincare-cuatro-dimensiones-esferas-exoticas/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1494348932629024",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18137978971807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant",
-    "link": "techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant",
-    "title": "How OpenAI turned its coding tools into dots, an always-on personal assistant",
-    "date": "2026-10-27T06:06:47.260Z",
-    "channel": "video_news"
-  },
-  {
     "url": "blog.n8n.io/introducing-n8n-v3",
     "link": "blog.n8n.io/introducing-n8n-v3",
     "title": "Introducing n8n 3.0",
@@ -1398,5 +1391,12 @@
     "title": "Los agentes de IA ya se están \"escapando\" a sus dueños: la pregunta es qué pasará cuando gobiernen las fábricas",
     "date": "2026-12-08T23:50:19.346Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/08/openai-conjetura-poincare-cuatro-dimensiones-esferas-exoticas",
+    "link": "https://wwwhatsnew.com/2026/12/08/openai-conjetura-poincare-cuatro-dimensiones-esferas-exoticas/",
+    "title": "OpenAI afirma que su IA ha refutado la conjetura de Poincaré en cuatro dimensiones: qué está demostrado y qué no",
+    "date": "2026-12-09T01:06:56.620Z",
+    "channel": "video_news"
   }
 ]
