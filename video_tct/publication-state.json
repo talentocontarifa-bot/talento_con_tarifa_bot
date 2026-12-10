@@ -3572,5 +3572,28 @@
         "id": "rALOUOQPFYk"
       }
     }
+  },
+  "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4": {
+    "source_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1330903472510119",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18138218218807797",
+        "phase": "publishing",
+        "id": "18124664176983853"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "wY0lNED29L8"
+      }
+    }
   }
 }
