@@ -3547,5 +3547,30 @@
         "id": "XFpPlUh7RGE"
       }
     }
+  },
+  "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c": {
+    "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1533468092053690",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18138196276807797",
+        "phase": "publishing",
+        "id": "17965627773257237"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7717543439097759745",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "rALOUOQPFYk"
+      }
+    }
   }
 }
