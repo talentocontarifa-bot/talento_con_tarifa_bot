@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/empresas-y-economia/despidos-tecnologicos-2026-rozan-197-000-pleno-giro-capital-ia",
-    "link": "xataka.com/empresas-y-economia/despidos-tecnologicos-2026-rozan-197-000-pleno-giro-capital-ia",
-    "title": "Los despidos tecnológicos de 2026 ya rozan los 197.000 en pleno giro del capital hacia la IA",
-    "date": "2026-10-28T18:33:19.845Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/28/presentaciones-ia-copilot-powerpoint-gemini-slides-gamma",
     "link": "wwwhatsnew.com/2026/10/28/presentaciones-ia-copilot-powerpoint-gemini-slides-gamma",
     "title": "Hacer presentaciones con IA: Copilot en PowerPoint, Gemini en Google Slides y Gamma",
@@ -1398,5 +1391,12 @@
     "title": "\"Entre cientos y miles de millones de dólares\": ya sabemos el coste estimado de Anthropic para romper el cifrado ECC",
     "date": "2026-12-10T13:01:00.842Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+    "link": "https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+    "title": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
+    "date": "2026-12-10T15:12:47.665Z",
+    "channel": "video_news"
   }
 ]

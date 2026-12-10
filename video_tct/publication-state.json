@@ -3595,5 +3595,27 @@
         "id": "wY0lNED29L8"
       }
     }
+  },
+  "045c020dbc1682fb714be4aa91fedb657b9ca02dc8bcb76036d4df64acc85e2b": {
+    "source_url": "https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2182934379263746",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18138280105807797",
+        "phase": "publishing",
+        "id": "17952865362067219"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
