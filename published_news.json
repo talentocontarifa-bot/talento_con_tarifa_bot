@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/10/28/presentaciones-ia-copilot-powerpoint-gemini-slides-gamma",
-    "link": "wwwhatsnew.com/2026/10/28/presentaciones-ia-copilot-powerpoint-gemini-slides-gamma",
-    "title": "Hacer presentaciones con IA: Copilot en PowerPoint, Gemini en Google Slides y Gamma",
-    "date": "2026-10-28T20:01:22.590Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/empresas-y-economia/que-anthropic-salga-a-bolsa-va-a-tener-consecuencias-para-constructora-espanola-ferrovial",
     "link": "xataka.com/empresas-y-economia/que-anthropic-salga-a-bolsa-va-a-tener-consecuencias-para-constructora-espanola-ferrovial",
     "title": "Que Anthropic salga a bolsa va a tener consecuencias hasta para una constructora española: Ferrovial",
@@ -1398,5 +1391,12 @@
     "title": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
     "date": "2026-12-10T15:12:47.665Z",
     "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide",
+    "link": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
+    "title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
+    "date": "2026-12-11T06:15:02.398Z",
+    "channel": "fb_article"
   }
 ]
