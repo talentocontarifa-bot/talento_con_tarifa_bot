@@ -3617,5 +3617,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "b5273c7e64ec1c1624a75486b58b668aac5d1f5ed26e11a255e428b927fe9c78": {
+    "source_url": "https://wwwhatsnew.com/2026/12/10/anthropic-claude-salvaguardas-criptografia-internet/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2624870934681973",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18138425635807797",
+        "phase": "publishing",
+        "id": "18351604342255280"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7717945428247037953",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "mwjG1bTCK7A"
+      }
+    }
   }
 }

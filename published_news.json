@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/empresas-y-economia/que-anthropic-salga-a-bolsa-va-a-tener-consecuencias-para-constructora-espanola-ferrovial",
-    "link": "xataka.com/empresas-y-economia/que-anthropic-salga-a-bolsa-va-a-tener-consecuencias-para-constructora-espanola-ferrovial",
-    "title": "Que Anthropic salga a bolsa va a tener consecuencias hasta para una constructora española: Ferrovial",
-    "date": "2026-10-28T23:44:06.121Z",
-    "channel": "video_news"
-  },
-  {
     "url": "theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
     "link": "theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
     "title": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
@@ -1398,5 +1391,12 @@
     "title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
     "date": "2026-12-11T06:15:02.398Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/10/anthropic-claude-salvaguardas-criptografia-internet",
+    "link": "https://wwwhatsnew.com/2026/12/10/anthropic-claude-salvaguardas-criptografia-internet/",
+    "title": "Anthropic endurece los límites de Claude para que no se use contra la criptografía de internet",
+    "date": "2026-12-11T07:26:05.485Z",
+    "channel": "video_news"
   }
 ]
