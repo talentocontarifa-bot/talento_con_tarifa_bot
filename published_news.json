@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-    "link": "theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-    "title": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
-    "date": "2026-10-29T06:53:44.864Z",
-    "channel": "video_news"
-  },
-  {
     "url": "blog.n8n.io/why-were-moving-n8ns-automation-team-beyond-the-service-desk-model",
     "link": "blog.n8n.io/why-were-moving-n8ns-automation-team-beyond-the-service-desk-model",
     "title": "Why We're Moving n8n's Automation Team Beyond the Service Desk Model",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/10/anthropic-claude-salvaguardas-criptografia-internet/",
     "title": "Anthropic endurece los límites de Claude para que no se use contra la criptografía de internet",
     "date": "2026-12-11T07:26:05.485Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "date": "2026-12-11T09:58:02.004Z",
     "channel": "video_news"
   }
 ]

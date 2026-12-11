@@ -3642,5 +3642,28 @@
         "id": "mwjG1bTCK7A"
       }
     }
+  },
+  "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb": {
+    "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1764313404628352",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18138446971807797",
+        "phase": "publishing",
+        "id": "18135161851696937"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "r-IcKK76HBk"
+      }
+    }
   }
 }
