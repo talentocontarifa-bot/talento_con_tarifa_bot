@@ -3665,5 +3665,26 @@
         "id": "r-IcKK76HBk"
       }
     }
+  },
+  "c86fcf49e1da0293054559e2f0e3ff8181ed4599f0ac13c36db6c59c4f622868": {
+    "source_url": "https://wwwhatsnew.com/2026/12/11/nvidia-propiedad-sistemas-ia-desvio-chips-china/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1110269598696996",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138513700807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

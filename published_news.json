@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/componentes/nvidia-esta-financiando-a-sus-proveedores-para-garantizar-que-podra-fabricar-todos-chips-ia-que-quiere-vender",
-    "link": "xataka.com/componentes/nvidia-esta-financiando-a-sus-proveedores-para-garantizar-que-podra-fabricar-todos-chips-ia-que-quiere-vender",
-    "title": "Nvidia está financiando a sus proveedores para garantizar que podrá fabricar todos los chips de IA que quiere vender",
-    "date": "2026-10-29T18:42:15.704Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/empresas-y-economia/openai-supone-11-ingresos-microsoft-eso-buena-mala-noticia",
     "link": "xataka.com/empresas-y-economia/openai-supone-11-ingresos-microsoft-eso-buena-mala-noticia",
     "title": "OpenAI ya supone el 11% de los ingresos de Microsoft. Y eso es una buena y una mala noticia",
@@ -1398,5 +1391,12 @@
     "title": "Cuánta agua y electricidad gasta de verdad una consulta a ChatGPT: OpenAI publica sus datos y los usuarios intensivos disparan la media",
     "date": "2026-12-11T13:01:02.549Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/11/nvidia-propiedad-sistemas-ia-desvio-chips-china",
+    "link": "https://wwwhatsnew.com/2026/12/11/nvidia-propiedad-sistemas-ia-desvio-chips-china/",
+    "title": "Nvidia conservará la propiedad de los sistemas de IA que entrega a las nubes regionales para saber dónde acaba cada chip",
+    "date": "2026-12-11T16:14:24.846Z",
+    "channel": "video_news"
   }
 ]
