@@ -3733,5 +3733,27 @@
         "id": "MvBgH27Hpwc"
       }
     }
+  },
+  "92a78b70453adb82da1d86835ab095806d61a5d5dd7b3f1d294955b225657794": {
+    "source_url": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "4817244445226617",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138709810807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "GEyd8piAnL8"
+      }
+    }
   }
 }
