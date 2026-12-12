@@ -3686,5 +3686,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "c5b3606afe33c74cb375743e2a6da7662165e380c1a57a91a00804ed67548604": {
+    "source_url": "https://wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1035649672936116",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18138642787807797",
+        "phase": "publishing",
+        "id": "18002087711830877"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7718315008836487220",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "bI-hsD0DbXI"
+      }
+    }
   }
 }

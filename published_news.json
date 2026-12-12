@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/oct/29/api-credits",
-    "link": "simonwillison.net/2026/oct/29/api-credits",
-    "title": "API credits benefit for eligible ChatGPT subscriptions",
-    "date": "2026-10-29T23:44:31.592Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/github-ha-tenido-que-hacer-algo-a-gran-escala-para-seguir-ritmo-ia-sus-cifras-explican-que-punto",
     "link": "xataka.com/robotica-e-ia/github-ha-tenido-que-hacer-algo-a-gran-escala-para-seguir-ritmo-ia-sus-cifras-explican-que-punto",
     "title": "GitHub ha tenido que hacer algo a gran escala para seguir el ritmo de la IA. Sus cifras explican hasta qué punto",
@@ -1398,5 +1391,12 @@
     "title": "GPT-6.3 Astra",
     "date": "2026-12-12T06:13:06.452Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente",
+    "link": "https://wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente/",
+    "title": "OpenAI lanza GPT-6.3 Astra: entiende vídeo y audio sin pasar por transcripciones y puede trabajar solo durante horas",
+    "date": "2026-12-12T07:22:31.502Z",
+    "channel": "video_news"
   }
 ]
