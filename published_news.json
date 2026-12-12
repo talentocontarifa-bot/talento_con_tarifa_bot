@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/empresas-y-economia/openai-supone-11-ingresos-microsoft-eso-buena-mala-noticia",
-    "link": "xataka.com/empresas-y-economia/openai-supone-11-ingresos-microsoft-eso-buena-mala-noticia",
-    "title": "OpenAI ya supone el 11% de los ingresos de Microsoft. Y eso es una buena y una mala noticia",
-    "date": "2026-10-29T20:00:12.758Z",
-    "channel": "video_news"
-  },
-  {
     "url": "simonwillison.net/2026/oct/29/api-credits",
     "link": "simonwillison.net/2026/oct/29/api-credits",
     "title": "API credits benefit for eligible ChatGPT subscriptions",
@@ -1398,5 +1391,12 @@
     "title": "Nvidia conservará la propiedad de los sistemas de IA que entrega a las nubes regionales para saber dónde acaba cada chip",
     "date": "2026-12-11T16:14:24.846Z",
     "channel": "video_news"
+  },
+  {
+    "url": "simonwillison.net/2026/dec/11/gpt-63-astra",
+    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "title": "GPT-6.3 Astra",
+    "date": "2026-12-12T06:13:06.452Z",
+    "channel": "fb_article"
   }
 ]
