@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/github-ha-tenido-que-hacer-algo-a-gran-escala-para-seguir-ritmo-ia-sus-cifras-explican-que-punto",
-    "link": "xataka.com/robotica-e-ia/github-ha-tenido-que-hacer-algo-a-gran-escala-para-seguir-ritmo-ia-sus-cifras-explican-que-punto",
-    "title": "GitHub ha tenido que hacer algo a gran escala para seguir el ritmo de la IA. Sus cifras explican hasta qué punto",
-    "date": "2026-10-30T06:56:23.796Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/30/mistral-large-4-le-chonk-pesos-abiertos-ciberseguridad",
     "link": "wwwhatsnew.com/2026/10/30/mistral-large-4-le-chonk-pesos-abiertos-ciberseguridad",
     "title": "Mistral libera Le Chonk, su modelo de un billón de parámetros: el mejor abierto de Occidente, pero no el que más sabe de ciberseguridad",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente/",
     "title": "OpenAI lanza GPT-6.3 Astra: entiende vídeo y audio sin pasar por transcripciones y puede trabajar solo durante horas",
     "date": "2026-12-12T07:22:31.502Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/personal-ai-agents",
+    "link": "https://blog.n8n.io/personal-ai-agents/",
+    "title": "13 Personal AI Agents Compared: Which One Works Best for You?",
+    "date": "2026-12-12T10:24:58.223Z",
     "channel": "video_news"
   }
 ]

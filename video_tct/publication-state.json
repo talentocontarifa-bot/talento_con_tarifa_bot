@@ -3711,5 +3711,27 @@
         "id": "bI-hsD0DbXI"
       }
     }
+  },
+  "b281a862a03dfc9bdf321ccb7849937b31947c7f5c2b516c99bc796f4ed93222": {
+    "source_url": "https://blog.n8n.io/personal-ai-agents/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "29299662489702389",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138662047807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "MvBgH27Hpwc"
+      }
+    }
   }
 }
