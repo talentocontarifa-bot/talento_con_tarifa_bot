@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text",
-    "link": "techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text",
-    "title": "Zest’s new AI agent finds restaurants and books reservations over text",
-    "date": "2026-10-30T19:51:30.477Z",
-    "channel": "video_news"
-  },
-  {
     "url": "theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
     "link": "theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
     "title": "The biggest names in AI are backing a new way to opt out of scraping",
@@ -1398,5 +1391,12 @@
     "title": "Un estudiante ha descubierto un potencial planeta enano del Sistema Solar con Claude",
     "date": "2026-12-12T15:28:54.421Z",
     "channel": "video_news"
+  },
+  {
+    "url": "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "date": "2026-12-13T05:00:12.925Z",
+    "channel": "fb_article"
   }
 ]
