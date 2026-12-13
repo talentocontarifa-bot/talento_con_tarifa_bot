@@ -3776,5 +3776,29 @@
         "status": "requires_review"
       }
     }
+  },
+  "7c678430565b64d32e608e673d48f26b0b1f3e9fe8e3f319dae29252066d31f7": {
+    "source_url": "https://wwwhatsnew.com/2026/12/13/adobe-muse-meta-conector-copilot-claude/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1515368217116239",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138826951807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7718701167957657620",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "wu-1OUjv5Sw"
+      }
+    }
   }
 }
