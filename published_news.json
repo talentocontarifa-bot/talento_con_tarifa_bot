@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-    "link": "theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-    "title": "The biggest names in AI are backing a new way to opt out of scraping",
-    "date": "2026-10-30T23:24:19.880Z",
-    "channel": "video_news"
-  },
-  {
     "url": "genbeta.com/inteligencia-artificial/sam-altman-creador-chatgpt-mundo-deberia-aceptar-que-sucedan-algunas-cosas-malas-aras-beneficios-ia",
     "link": "genbeta.com/inteligencia-artificial/sam-altman-creador-chatgpt-mundo-deberia-aceptar-que-sucedan-algunas-cosas-malas-aras-beneficios-ia",
     "title": "Sam Altman, creador de ChatGPT: \"El mundo debería aceptar que sucedan algunas cosas malas\" en aras de los beneficios de la IA",
@@ -1398,5 +1391,12 @@
     "title": "Researchers derailed AI cyberattacks with video games",
     "date": "2026-12-13T05:00:12.925Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "date": "2026-12-13T05:49:51.943Z",
+    "channel": "video_news"
   }
 ]

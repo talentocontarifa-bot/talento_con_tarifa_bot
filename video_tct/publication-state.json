@@ -3755,5 +3755,26 @@
         "id": "GEyd8piAnL8"
       }
     }
+  },
+  "0377ef84a0e9eaf74531d45de1ef2c6596358dba8451da9f3334f4da12d2606c": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1141855638692216",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138810028807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
