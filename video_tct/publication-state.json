@@ -3800,5 +3800,29 @@
         "id": "wu-1OUjv5Sw"
       }
     }
+  },
+  "682d0b4c9877a7ffbc10b2044f442773e96104f3b4caa32b38cb36a585c75848": {
+    "source_url": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1684969843293780",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18138877714807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7718793780257753140",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "WzZEMzYOyuY"
+      }
+    }
   }
 }
