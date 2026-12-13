@@ -1,12 +1,5 @@
 [
   {
-    "url": "genbeta.com/inteligencia-artificial/grok-elon-musk-lanza-primer-episodio-odyssey-generado-inteligencia-artificial",
-    "link": "genbeta.com/inteligencia-artificial/grok-elon-musk-lanza-primer-episodio-odyssey-generado-inteligencia-artificial",
-    "title": "Grok de Elon Musk lanza el primer episodio de “Odyssey” generado por inteligencia artificial",
-    "date": "2026-10-31T13:03:10.762Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/10/31/generar-video-ia-herramientas-synthid-c2pa-usos-prohibidos",
     "link": "wwwhatsnew.com/2026/10/31/generar-video-ia-herramientas-synthid-c2pa-usos-prohibidos",
     "title": "Generar vídeo con IA: qué herramientas siguen en pie, qué marcas de agua llevan los clips y qué te prohíben hacer",
@@ -1398,5 +1391,12 @@
     "title": "Adobe lleva Photoshop y Acrobat al agente Muse de Meta y amplía sus conectores para Copilot y Claude",
     "date": "2026-12-13T08:20:25.737Z",
     "channel": "video_news"
+  },
+  {
+    "url": "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "date": "2026-12-13T13:06:02.777Z",
+    "channel": "fb_article"
   }
 ]
