@@ -3868,5 +3868,29 @@
         "id": "bMckgqJ16KM"
       }
     }
+  },
+  "eb5c4838789e98963433c2f9ea5684cf40470730caeb8b055124ea6c72ce3b8a": {
+    "source_url": "https://spanish.entrepreneur.com/tecnologia/3-estrategias-practicas-para-aprovechar-la-ia-en-tu-empresa-el-proximo-ano",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2364337017680934",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139080775807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7719182618545260545",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "uAOb-OKMlIk"
+      }
+    }
   }
 }
