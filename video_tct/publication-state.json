@@ -3843,5 +3843,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "642e22afe57ce040583bab45113c73b41df554e54118f7ce66dce05f149670dc": {
+    "source_url": "https://wwwhatsnew.com/2026/12/14/claude-candidato-planeta-enano-tess-doctorando-toronto/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1860231481788760",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18139028014807797",
+        "phase": "publishing",
+        "id": "18149068678611201"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7719080428941871111",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "bMckgqJ16KM"
+      }
+    }
   }
 }

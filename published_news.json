@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/01/extension-claude-code-manipulada-cursor-puerta-trasera-ssh",
-    "link": "wwwhatsnew.com/2026/11/01/extension-claude-code-manipulada-cursor-puerta-trasera-ssh",
-    "title": "Una copia manipulada de la extensión de Claude Code estuvo 11 horas en la tienda de Cursor y llegó a 5.000 usuarios",
-    "date": "2026-11-01T13:00:58.101Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/servicios/meteorico-ascenso-chatgpt-noviembre-2022-grafico-mil-millones-usuarios-sorpasso-a-tiktok",
     "link": "xataka.com/servicios/meteorico-ascenso-chatgpt-noviembre-2022-grafico-mil-millones-usuarios-sorpasso-a-tiktok",
     "title": "El meteórico ascenso de ChatGPT desde noviembre de 2022, en un gráfico: mil millones de usuarios y sorpasso a Tiktok",
@@ -1397,6 +1390,13 @@
     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "date": "2026-12-14T05:26:12.832Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/14/claude-candidato-planeta-enano-tess-doctorando-toronto",
+    "link": "https://wwwhatsnew.com/2026/12/14/claude-candidato-planeta-enano-tess-doctorando-toronto/",
+    "title": "Un doctorando encuentra con Claude un posible planeta enano escondido en imágenes públicas de telescopios",
+    "date": "2026-12-14T08:51:23.546Z",
     "channel": "video_news"
   }
 ]
