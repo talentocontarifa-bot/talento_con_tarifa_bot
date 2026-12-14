@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/01/crear-musica-ia-suno-udio-derechos-spotify-youtube",
-    "link": "wwwhatsnew.com/2026/11/01/crear-musica-ia-suno-udio-derechos-spotify-youtube",
-    "title": "Crear música con IA: qué herramientas hay, de quién es la canción y si puedes subirla a Spotify o YouTube",
-    "date": "2026-11-01T07:16:51.754Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/01/extension-claude-code-manipulada-cursor-puerta-trasera-ssh",
     "link": "wwwhatsnew.com/2026/11/01/extension-claude-code-manipulada-cursor-puerta-trasera-ssh",
     "title": "Una copia manipulada de la extensión de Claude Code estuvo 11 horas en la tienda de Cursor y llegó a 5.000 usuarios",
@@ -1398,5 +1391,12 @@
     "title": "Claude users’ biggest request is AI safety",
     "date": "2026-12-14T04:02:28.933Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "simonwillison.net/2026/dec/13/astra-is-a-beast",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "date": "2026-12-14T05:26:12.832Z",
+    "channel": "video_news"
   }
 ]

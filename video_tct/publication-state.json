@@ -3824,5 +3824,24 @@
         "id": "WzZEMzYOyuY"
       }
     }
+  },
+  "e778e8e8502a35e8eaba749867905fb7e618aba30486018b84949f6b920a61bd": {
+    "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "requires_review",
+        "id": "1718477833023695",
+        "phase": "upload"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
