@@ -3892,5 +3892,28 @@
         "id": "uAOb-OKMlIk"
       }
     }
+  },
+  "582fc21246b4f98adb11019c57d9b4f2978f700df1c46fc293728ebbfbb38535": {
+    "source_url": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1026608349915692",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139211968807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7719497985373063189",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
