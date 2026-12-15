@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/02/ia-movil-apple-intelligence-galaxy-ai-gemini-espana",
-    "link": "wwwhatsnew.com/2026/11/02/ia-movil-apple-intelligence-galaxy-ai-gemini-espana",
-    "title": "Apple Intelligence, Galaxy AI y Gemini en Android: qué IA del móvil puedes usar en España y dónde se procesa cada cosa",
-    "date": "2026-11-02T23:00:09.509Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens",
     "link": "techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens",
     "title": "Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
     "title": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
     "date": "2026-12-15T15:02:15.279Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/15/nemesiis-microsoft-iis-hackers-ia-artex-nasa-organismos-eeuu",
+    "link": "https://wwwhatsnew.com/2026/12/15/nemesiis-microsoft-iis-hackers-ia-artex-nasa-organismos-eeuu/",
+    "title": "Hackers con IA aprovechan el fallo NemesIIS de Microsoft para atacar a unos 80 organismos públicos de EE. UU., entre ellos la NASA",
+    "date": "2026-12-15T20:08:26.643Z",
     "channel": "video_news"
   }
 ]

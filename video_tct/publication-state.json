@@ -3937,5 +3937,26 @@
         "id": "lp6QlSuFtG4"
       }
     }
+  },
+  "822af5ba1549f0896c2fb272f7d9a89eb6f7ca32e1cee74942dc898b3fa47ce7": {
+    "source_url": "https://wwwhatsnew.com/2026/12/15/nemesiis-microsoft-iis-hackers-ia-artex-nasa-organismos-eeuu/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1201247089088110",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139281430807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
