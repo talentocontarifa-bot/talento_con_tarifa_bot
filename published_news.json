@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/negocio-que-anthropic-promete-a-sus-inversores-vale-40-billones-que-cobramos-quienes-hacemos-que-quiere-hacer-su-ia",
-    "link": "xataka.com/robotica-e-ia/negocio-que-anthropic-promete-a-sus-inversores-vale-40-billones-que-cobramos-quienes-hacemos-que-quiere-hacer-su-ia",
-    "title": "El negocio que Anthropic promete a sus inversores vale 40 billones. Es lo que cobramos quienes hacemos lo que quiere hacer su IA",
-    "date": "2026-11-01T23:14:55.333Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/02/anthropic-renombra-claude-max-ultra-limite-cinco-horas",
     "link": "wwwhatsnew.com/2026/11/02/anthropic-renombra-claude-max-ultra-limite-cinco-horas",
     "title": "Anthropic renombra sus planes de Claude: el Max 20x pasa a llamarse Ultra y pierde el límite de cinco horas",
@@ -1398,5 +1391,12 @@
     "title": "3 estrategias prácticas para aprovechar la IA en tu empresa el próximo año",
     "date": "2026-12-14T15:27:14.829Z",
     "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows",
+    "link": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
+    "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+    "date": "2026-12-15T10:23:11.428Z",
+    "channel": "fb_article"
   }
 ]
