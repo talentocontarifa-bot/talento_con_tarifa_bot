@@ -3915,5 +3915,27 @@
         "status": "requires_review"
       }
     }
+  },
+  "52d7b007fbd552cdcf0b62d95a8c0e38a7b3a16d226d8cddc61ed3f8aa091b56": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1883142196036355",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139240318807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "lp6QlSuFtG4"
+      }
+    }
   }
 }
