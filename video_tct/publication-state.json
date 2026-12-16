@@ -3958,5 +3958,27 @@
         "status": "requires_review"
       }
     }
+  },
+  "6c80276f7f62d467596bafda445befd0850f4dcb5d341727700b780119b3320a": {
+    "source_url": "https://blog.n8n.io/workflows-in-your-skills/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1151894600809485",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18139349329807797",
+        "phase": "publishing",
+        "id": "18062456186566415"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

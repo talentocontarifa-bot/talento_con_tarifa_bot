@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/2/llm",
-    "link": "simonwillison.net/2026/nov/2/llm",
-    "title": "llm 0.37",
-    "date": "2026-11-03T07:45:48.373Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/03/ios-redmi-note-12-android-claude-ia",
     "link": "wwwhatsnew.com/2026/11/03/ios-redmi-note-12-android-claude-ia",
     "title": "Logran arrancar iOS en un Redmi Note 12, un móvil Android, con ayuda de agentes de IA como Claude",
@@ -1398,5 +1391,12 @@
     "title": "Brazil's Nubank will provide an MCP server for AI agents",
     "date": "2026-12-16T06:11:03.299Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/workflows-in-your-skills",
+    "link": "https://blog.n8n.io/workflows-in-your-skills/",
+    "title": "Workflows in your skills",
+    "date": "2026-12-16T07:17:13.363Z",
+    "channel": "video_news"
   }
 ]
