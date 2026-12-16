@@ -3980,5 +3980,29 @@
         "status": "requires_review"
       }
     }
+  },
+  "7ba3f3129b37a65b0ae18ae372dc0ffb944062a737d5ab8e477acec1c5f29ae8": {
+    "source_url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1754259639468279",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139379923807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7719874444189927442",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "bGmddJC4YTA"
+      }
+    }
   }
 }
