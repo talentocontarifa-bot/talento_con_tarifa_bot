@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens",
-    "link": "techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens",
-    "title": "Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
-    "date": "2026-11-03T01:59:00.404Z",
-    "channel": "video_news"
-  },
-  {
     "url": "simonwillison.net/2026/nov/2/llm",
     "link": "simonwillison.net/2026/nov/2/llm",
     "title": "llm 0.37",
@@ -1398,5 +1391,12 @@
     "title": "Hackers con IA aprovechan el fallo NemesIIS de Microsoft para atacar a unos 80 organismos públicos de EE. UU., entre ellos la NASA",
     "date": "2026-12-15T20:08:26.643Z",
     "channel": "video_news"
+  },
+  {
+    "url": "nu-mcp.nubank.com.br?lang=en",
+    "link": "https://nu-mcp.nubank.com.br/?lang=en",
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "date": "2026-12-16T06:11:03.299Z",
+    "channel": "fb_article"
   }
 ]
