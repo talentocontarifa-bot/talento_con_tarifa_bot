@@ -4004,5 +4004,29 @@
         "id": "bGmddJC4YTA"
       }
     }
+  },
+  "3fce5f4bf46a5d054205bb38064f6305b3dc4cfd8caed727ae23dcc6b4497a58": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1969486544415198",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139456342807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7720033394381457429",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "s3Q-5DPZDwY"
+      }
+    }
   }
 }
