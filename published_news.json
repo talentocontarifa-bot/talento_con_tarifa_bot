@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits",
-    "link": "techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits",
-    "title": "Open source AI is booming. Hugging Face explains who profits.",
-    "date": "2026-11-04T21:02:18.140Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/empresas-y-economia/revolut-pasa-claude-code-codex-pone-a-2-000-ingenieros-a-trabajar-glm-5-3-su-factura-ia-ahora-diez-veces-menor",
     "link": "xataka.com/empresas-y-economia/revolut-pasa-claude-code-codex-pone-a-2-000-ingenieros-a-trabajar-glm-5-3-su-factura-ia-ahora-diez-veces-menor",
     "title": "Revolut pasa de Claude Code o Codex y pone a 2.000 ingenieros a trabajar con GLM 5.3: su factura de IA es ahora diez veces menor",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
     "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
     "date": "2026-12-17T13:03:45.814Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/partner-ecosystem-2026",
+    "link": "https://blog.n8n.io/partner-ecosystem-2026/",
+    "title": "In 2026, partners chose n8n as the AI orchestration layer",
+    "date": "2026-12-17T18:10:25.625Z",
     "channel": "fb_article"
   }
 ]
