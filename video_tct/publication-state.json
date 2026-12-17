@@ -4073,5 +4073,28 @@
         "status": "requires_review"
       }
     }
+  },
+  "2beac3c4e10ba75861ac69ef256c04acadf413f261924845af5c0e14aa11741e": {
+    "source_url": "https://wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1476394137906304",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18139605739807797",
+        "phase": "publishing",
+        "id": "18120153992142649"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "DvepSYet5VY"
+      }
+    }
   }
 }

@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/empresas-y-economia/revolut-pasa-claude-code-codex-pone-a-2-000-ingenieros-a-trabajar-glm-5-3-su-factura-ia-ahora-diez-veces-menor",
-    "link": "xataka.com/empresas-y-economia/revolut-pasa-claude-code-codex-pone-a-2-000-ingenieros-a-trabajar-glm-5-3-su-factura-ia-ahora-diez-veces-menor",
-    "title": "Revolut pasa de Claude Code o Codex y pone a 2.000 ingenieros a trabajar con GLM 5.3: su factura de IA es ahora diez veces menor",
-    "date": "2026-11-05T00:39:20.061Z",
-    "channel": "video_news"
-  },
-  {
     "url": "news.ycombinator.com/item?id=50366117",
     "link": "news.ycombinator.com/item?id=50366117",
     "title": "Ask HN: What's your current AI agentic setup?",
@@ -1398,5 +1391,12 @@
     "title": "In 2026, partners chose n8n as the AI orchestration layer",
     "date": "2026-12-17T18:10:25.625Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec",
+    "link": "https://wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec/",
+    "title": "Allstate reconoce que su gran caída de noviembre fue por ciberataques «impulsados por IA»",
+    "date": "2026-12-17T19:32:21.921Z",
+    "channel": "video_news"
   }
 ]
