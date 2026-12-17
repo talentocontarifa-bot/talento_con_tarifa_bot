@@ -1,12 +1,5 @@
 [
   {
-    "url": "news.ycombinator.com/item?id=50366117",
-    "link": "news.ycombinator.com/item?id=50366117",
-    "title": "Ask HN: What's your current AI agentic setup?",
-    "date": "2026-11-05T07:49:46.152Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/05/chatgpt-gif-animados-images-2-6",
     "link": "wwwhatsnew.com/2026/11/05/chatgpt-gif-animados-images-2-6",
     "title": "ChatGPT ya crea GIF animados a partir de un texto o una foto con su nuevo modelo Images 2.6",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec/",
     "title": "Allstate reconoce que su gran caída de noviembre fue por ciberataques «impulsados por IA»",
     "date": "2026-12-17T19:32:21.921Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+    "link": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+    "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
+    "date": "2026-12-17T23:18:01.299Z",
     "channel": "video_news"
   }
 ]

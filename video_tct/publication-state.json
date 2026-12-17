@@ -4096,5 +4096,29 @@
         "id": "DvepSYet5VY"
       }
     }
+  },
+  "262aad13d0886779659535fd2ba9dbf998f1336b942d66d26e5c9ab866194b17": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1030213646213229",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139626637807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7720417007799257140",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "_GHeCJTfctY"
+      }
+    }
   }
 }
