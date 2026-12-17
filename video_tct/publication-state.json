@@ -4051,5 +4051,27 @@
         "id": "T-fg-IqpNss"
       }
     }
+  },
+  "a4386a3c8b6e9abd791f7c60b722001acba3a0941204d7c53e51877b67ea12d4": {
+    "source_url": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1484737143807441",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18139509910807797",
+        "phase": "publishing",
+        "id": "17903443893610943"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
