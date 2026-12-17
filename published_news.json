@@ -1,12 +1,5 @@
 [
   {
-    "url": "spanish.entrepreneur.com/noticias/la-ia-atrae-mas-inversion-en-startups-latinoamericanas-pero-el-capital-ya-no-garantiza-el-crecimiento",
-    "link": "spanish.entrepreneur.com/noticias/la-ia-atrae-mas-inversion-en-startups-latinoamericanas-pero-el-capital-ya-no-garantiza-el-crecimiento",
-    "title": "La IA atrae más inversión en startups latinoamericanas, pero el capital ya no garantiza el crecimiento",
-    "date": "2026-11-04T07:23:24.351Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/04/preguntar-ia-sintomas-analisis-medicos-chatgpt-gemini-claude",
     "link": "wwwhatsnew.com/2026/11/04/preguntar-ia-sintomas-analisis-medicos-chatgpt-gemini-claude",
     "title": "Preguntar a la IA por síntomas o análisis médicos: qué permiten ChatGPT, Gemini y Claude y qué pasa con tus datos de salud",
@@ -1397,6 +1390,13 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
     "date": "2026-12-16T22:30:42.832Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+    "link": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+    "title": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+    "date": "2026-12-17T01:15:24.191Z",
     "channel": "video_news"
   }
 ]

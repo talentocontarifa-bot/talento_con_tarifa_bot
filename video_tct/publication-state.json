@@ -4028,5 +4028,28 @@
         "id": "s3Q-5DPZDwY"
       }
     }
+  },
+  "32f4eb5951087bae9025c5bc3f5ff5266be294a255662e4798ec38dda1dc86ce": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2001640094576438",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18139471699807797",
+        "phase": "publishing",
+        "id": "18032491430699786"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "T-fg-IqpNss"
+      }
+    }
   }
 }
