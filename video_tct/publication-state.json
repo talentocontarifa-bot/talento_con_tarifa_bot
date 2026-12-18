@@ -4142,5 +4142,29 @@
         "status": "requires_review"
       }
     }
+  },
+  "5d31778a1733848e6abdb380ecec83d185c4a6c51db8a4a8423530e29ea1269c": {
+    "source_url": "https://wwwhatsnew.com/2026/12/18/gemini-live-duplex-1-ia-voz-escucha-habla-a-la-vez/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1831599184785347",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139779706807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7720729348243900424",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "9k2jLVWzQD4"
+      }
+    }
   }
 }

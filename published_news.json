@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-    "link": "theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-    "title": "Perplexity launches its own take on AI agents for work",
-    "date": "2026-11-06T00:39:38.716Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/06/openai-gpt-6-cyber-fallos-firefox",
     "link": "wwwhatsnew.com/2026/11/06/openai-gpt-6-cyber-fallos-firefox",
     "title": "OpenAI lanza GPT-6 Cyber y dice que ya ha encontrado 81 fallos nuevos en Firefox",
@@ -1398,5 +1391,12 @@
     "title": "New in n8n Agents: Guardrails",
     "date": "2026-12-18T17:56:32.565Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/18/gemini-live-duplex-1-ia-voz-escucha-habla-a-la-vez",
+    "link": "https://wwwhatsnew.com/2026/12/18/gemini-live-duplex-1-ia-voz-escucha-habla-a-la-vez/",
+    "title": "Gemini Live Duplex 1: Google presenta una IA de voz que escucha, mira y habla a la vez",
+    "date": "2026-12-18T19:29:12.109Z",
+    "channel": "video_news"
   }
 ]
