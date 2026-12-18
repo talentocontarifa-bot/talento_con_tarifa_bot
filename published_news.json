@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/empresas-y-economia/no-todos-tokens-que-producen-modelos-valen-dario-amodei-sugiere-modelo-precios-dinamicos-funcion-tarea",
-    "link": "xataka.com/empresas-y-economia/no-todos-tokens-que-producen-modelos-valen-dario-amodei-sugiere-modelo-precios-dinamicos-funcion-tarea",
-    "title": "Dario Amodei, CEO de Anthropic: “no todos los tokens que producen los modelos valen lo mismo”",
-    "date": "2026-11-05T21:21:21.553Z",
-    "channel": "video_news"
-  },
-  {
     "url": "theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
     "link": "theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
     "title": "Perplexity launches its own take on AI agents for work",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
     "title": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una solución: no lo uses",
     "date": "2026-12-18T13:07:33.019Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/new-in-n8n-agents-guardrails",
+    "link": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+    "title": "New in n8n Agents: Guardrails",
+    "date": "2026-12-18T17:56:32.565Z",
     "channel": "fb_article"
   }
 ]
