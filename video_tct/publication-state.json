@@ -4120,5 +4120,27 @@
         "id": "_GHeCJTfctY"
       }
     }
+  },
+  "62457bfa89ceaa7b2442d2d54025db3480ef9a7dd6f9c99af679e0f112eaad3a": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1017561960938936",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18139673404807797",
+        "phase": "publishing",
+        "id": "18142706269629793"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
