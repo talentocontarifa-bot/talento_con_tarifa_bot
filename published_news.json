@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/06/openai-gpt-6-cyber-fallos-firefox",
-    "link": "wwwhatsnew.com/2026/11/06/openai-gpt-6-cyber-fallos-firefox",
-    "title": "OpenAI lanza GPT-6 Cyber y dice que ya ha encontrado 81 fallos nuevos en Firefox",
-    "date": "2026-11-06T07:49:22.642Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/06/anthropic-flashprove-verificar-modelo-ia",
     "link": "wwwhatsnew.com/2026/11/06/anthropic-flashprove-verificar-modelo-ia",
     "title": "Anthropic publica FlashProve, una forma de demostrar con criptografía qué modelo de IA generó una respuesta",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/18/gemini-live-duplex-1-ia-voz-escucha-habla-a-la-vez/",
     "title": "Gemini Live Duplex 1: Google presenta una IA de voz que escucha, mira y habla a la vez",
     "date": "2026-12-18T19:29:12.109Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
+    "link": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
+    "title": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros",
+    "date": "2026-12-18T23:19:06.741Z",
     "channel": "video_news"
   }
 ]

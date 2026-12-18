@@ -4166,5 +4166,29 @@
         "id": "9k2jLVWzQD4"
       }
     }
+  },
+  "a6177d5e25aca2df2b6278badb952c5ecd91a53bbb788510a3036db19878090e": {
+    "source_url": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2238972546698958",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139811179807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7720788246825289749",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "O4iVFPM4MU0"
+      }
+    }
   }
 }
