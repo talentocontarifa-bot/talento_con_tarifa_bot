@@ -1,12 +1,5 @@
 [
   {
-    "url": "genbeta.com/actualidad/shigeru-miyamoto-73-anos-inteligencia-artificial-generativa-ia-llegara-a-encargarse-todo-siempre-habra-papel-para-nosotros",
-    "link": "genbeta.com/actualidad/shigeru-miyamoto-73-anos-inteligencia-artificial-generativa-ia-llegara-a-encargarse-todo-siempre-habra-papel-para-nosotros",
-    "title": "Shigeru Miyamoto (73 años), sobre la inteligencia artificial generativa: “Si la IA llegara a encargarse de todo, siempre habrá un papel para nosotros”",
-    "date": "2026-11-05T20:21:38.606Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/empresas-y-economia/no-todos-tokens-que-producen-modelos-valen-dario-amodei-sugiere-modelo-precios-dinamicos-funcion-tarea",
     "link": "xataka.com/empresas-y-economia/no-todos-tokens-que-producen-modelos-valen-dario-amodei-sugiere-modelo-precios-dinamicos-funcion-tarea",
     "title": "Dario Amodei, CEO de Anthropic: “no todos los tokens que producen los modelos valen lo mismo”",
@@ -1398,5 +1391,12 @@
     "title": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
     "date": "2026-12-18T06:24:20.328Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
+    "link": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
+    "title": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una solución: no lo uses",
+    "date": "2026-12-18T13:07:33.019Z",
+    "channel": "fb_article"
   }
 ]
