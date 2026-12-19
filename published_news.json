@@ -1,12 +1,5 @@
 [
   {
-    "url": "genbeta.com/laboral/jeff-bezos-revela-vision-inteligencia-artificial-que-podria-transformar-jornada-laboral-estadounidense",
-    "link": "genbeta.com/laboral/jeff-bezos-revela-vision-inteligencia-artificial-que-podria-transformar-jornada-laboral-estadounidense",
-    "title": "Jeff Bezos revela una visión de inteligencia artificial que podría transformar la jornada laboral estadounidense.",
-    "date": "2026-11-06T20:42:12.761Z",
-    "channel": "video_news"
-  },
-  {
     "url": "spanish.entrepreneur.com/tecnologia/asi-es-como-los-agentes-de-ia-estan-transformando-la-infraestructura-tecnologica-de-los-bancos",
     "link": "spanish.entrepreneur.com/tecnologia/asi-es-como-los-agentes-de-ia-estan-transformando-la-infraestructura-tecnologica-de-los-bancos",
     "title": "Así es como los agentes de IA están transformando la infraestructura tecnológica de los bancos",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/19/gemini-helium-google-sustituye-hydrogen-precio-benchmarks/",
     "title": "Gemini Helium: Google releva a Hydrogen a las cinco semanas con un modelo que gasta menos tokens al mismo precio",
     "date": "2026-12-19T13:02:07.832Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/19/anthropic-claude-conjectures-biologia-100-millones-becas",
+    "link": "https://wwwhatsnew.com/2026/12/19/anthropic-claude-conjectures-biologia-100-millones-becas/",
+    "title": "Anthropic ofrece hasta 100 millones para que científicos comprueben los «descubrimientos» de Claude en biología",
+    "date": "2026-12-19T17:24:48.592Z",
     "channel": "fb_article"
   }
 ]
