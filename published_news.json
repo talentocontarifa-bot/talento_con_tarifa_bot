@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/06/anthropic-flashprove-verificar-modelo-ia",
-    "link": "wwwhatsnew.com/2026/11/06/anthropic-flashprove-verificar-modelo-ia",
-    "title": "Anthropic publica FlashProve, una forma de demostrar con criptografía qué modelo de IA generó una respuesta",
-    "date": "2026-11-06T13:01:02.369Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "genbeta.com/actualidad/desarrollador-frustrado-adobe-crea-photoshop-premiere-otros-ia-como-codigo-abierto",
     "link": "genbeta.com/actualidad/desarrollador-frustrado-adobe-crea-photoshop-premiere-otros-ia-como-codigo-abierto",
     "title": "Desarrollador frustrado de Adobe crea Photoshop, Premiere y otros con IA como código abierto",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
     "title": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros",
     "date": "2026-12-18T23:19:06.741Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara",
+    "link": "https://wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara/",
+    "title": "ChatGPT ya ve, escucha y habla a la vez: OpenAI lanza GPT-Live-1.2 con vídeo en directo",
+    "date": "2026-12-19T06:09:10.707Z",
     "channel": "video_news"
   }
 ]

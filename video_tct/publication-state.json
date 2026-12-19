@@ -4190,5 +4190,27 @@
         "id": "O4iVFPM4MU0"
       }
     }
+  },
+  "b6f22acf4a7312c54a19f36d8a87d7f0081ee7a1f4f727435a175bc7b8b425a0": {
+    "source_url": "https://wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1869419227706867",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18139871911807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "01kLluKvrFo"
+      }
+    }
   }
 }
