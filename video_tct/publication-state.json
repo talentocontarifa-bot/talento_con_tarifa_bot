@@ -4212,5 +4212,28 @@
         "id": "01kLluKvrFo"
       }
     }
+  },
+  "a077186f78fc98deaefc17c8a767bfc685f6a4e9fbd8ff60dfaebfe57d168db7": {
+    "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1500384122038974",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140023225807797",
+        "phase": "publishing",
+        "id": "17899132764618117"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "LRGRDDUv8LY"
+      }
+    }
   }
 }

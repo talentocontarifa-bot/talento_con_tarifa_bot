@@ -1,12 +1,5 @@
 [
   {
-    "url": "spanish.entrepreneur.com/tecnologia/asi-es-como-los-agentes-de-ia-estan-transformando-la-infraestructura-tecnologica-de-los-bancos",
-    "link": "spanish.entrepreneur.com/tecnologia/asi-es-como-los-agentes-de-ia-estan-transformando-la-infraestructura-tecnologica-de-los-bancos",
-    "title": "Así es como los agentes de IA están transformando la infraestructura tecnológica de los bancos",
-    "date": "2026-11-06T23:54:44.993Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/07/artex-herramientas-ciberataque-ia-expuestas",
     "link": "wwwhatsnew.com/2026/11/07/artex-herramientas-ciberataque-ia-expuestas",
     "title": "Detectan más de 800 instancias de una herramienta de ciberataque con IA expuestas en internet sin contraseña",
@@ -1398,5 +1391,12 @@
     "title": "Anthropic ofrece hasta 100 millones para que científicos comprueben los «descubrimientos» de Claude en biología",
     "date": "2026-12-19T17:24:48.592Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "title": "The year AI got better, and the backlash got worse",
+    "date": "2026-12-19T22:43:40.999Z",
+    "channel": "video_news"
   }
 ]
