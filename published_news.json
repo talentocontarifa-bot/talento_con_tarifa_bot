@@ -1,12 +1,5 @@
 [
   {
-    "url": "genbeta.com/actualidad/desarrollador-frustrado-adobe-crea-photoshop-premiere-otros-ia-como-codigo-abierto",
-    "link": "genbeta.com/actualidad/desarrollador-frustrado-adobe-crea-photoshop-premiere-otros-ia-como-codigo-abierto",
-    "title": "Desarrollador frustrado de Adobe crea Photoshop, Premiere y otros con IA como código abierto",
-    "date": "2026-11-06T19:44:51.170Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "genbeta.com/laboral/jeff-bezos-revela-vision-inteligencia-artificial-que-podria-transformar-jornada-laboral-estadounidense",
     "link": "genbeta.com/laboral/jeff-bezos-revela-vision-inteligencia-artificial-que-podria-transformar-jornada-laboral-estadounidense",
     "title": "Jeff Bezos revela una visión de inteligencia artificial que podría transformar la jornada laboral estadounidense.",
@@ -1398,5 +1391,12 @@
     "title": "ChatGPT ya ve, escucha y habla a la vez: OpenAI lanza GPT-Live-1.2 con vídeo en directo",
     "date": "2026-12-19T06:09:10.707Z",
     "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/19/gemini-helium-google-sustituye-hydrogen-precio-benchmarks",
+    "link": "https://wwwhatsnew.com/2026/12/19/gemini-helium-google-sustituye-hydrogen-precio-benchmarks/",
+    "title": "Gemini Helium: Google releva a Hydrogen a las cinco semanas con un modelo que gasta menos tokens al mismo precio",
+    "date": "2026-12-19T13:02:07.832Z",
+    "channel": "fb_article"
   }
 ]
