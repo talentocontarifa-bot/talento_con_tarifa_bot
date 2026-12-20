@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-    "link": "theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-    "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-    "date": "2026-11-07T17:53:56.871Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/07/perplexity-teammates-agentes-ia-trabajo",
     "link": "wwwhatsnew.com/2026/11/07/perplexity-teammates-agentes-ia-trabajo",
     "title": "Perplexity lanza Teammates: agentes de IA que trabajan solos, se coordinan y hasta incorporan a otros",
@@ -1398,5 +1391,12 @@
     "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
     "date": "2026-12-20T06:00:08.301Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+    "link": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+    "title": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+    "date": "2026-12-20T13:01:33.761Z",
+    "channel": "fb_article"
   }
 ]
