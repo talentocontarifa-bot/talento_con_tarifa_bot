@@ -4281,5 +4281,27 @@
         "id": "Z_W2ESP-d68"
       }
     }
+  },
+  "7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1729336122308556",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18140207890807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "wEeJUsTBTPM"
+      }
+    }
   }
 }
