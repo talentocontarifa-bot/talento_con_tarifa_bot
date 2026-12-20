@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/07/artex-herramientas-ciberataque-ia-expuestas",
-    "link": "wwwhatsnew.com/2026/11/07/artex-herramientas-ciberataque-ia-expuestas",
-    "title": "Detectan más de 800 instancias de una herramienta de ciberataque con IA expuestas en internet sin contraseña",
-    "date": "2026-11-07T13:01:06.019Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
     "link": "theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
     "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
@@ -1397,6 +1390,13 @@
     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "title": "The year AI got better, and the backlash got worse",
     "date": "2026-12-19T22:43:40.999Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+    "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+    "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+    "date": "2026-12-20T06:00:08.301Z",
     "channel": "video_news"
   }
 ]
