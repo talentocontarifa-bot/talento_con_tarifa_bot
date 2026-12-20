@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/07/amazon-alexa-comprar-mensaje-texto",
-    "link": "wwwhatsnew.com/2026/11/07/amazon-alexa-comprar-mensaje-texto",
-    "title": "Amazon deja comprar escribiendo a Alexa por mensaje, justo después de cerrar la puerta a los agentes ajenos",
-    "date": "2026-11-07T23:15:03.250Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/07/ia-declaracion-renta-asistente-virtual-aeat-chatgpt-errores-datos",
     "link": "wwwhatsnew.com/2026/11/07/ia-declaracion-renta-asistente-virtual-aeat-chatgpt-errores-datos",
     "title": "Usar la IA para la declaración de la renta: qué asistentes ofrece Hacienda, por qué ChatGPT puede equivocarse y qué datos no darle nunca",
@@ -1398,5 +1391,12 @@
     "title": "Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
     "date": "2026-12-20T17:34:10.501Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+    "link": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+    "title": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+    "date": "2026-12-20T19:02:13.393Z",
+    "channel": "video_news"
   }
 ]
