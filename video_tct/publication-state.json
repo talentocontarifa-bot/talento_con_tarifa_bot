@@ -4325,5 +4325,28 @@
         "id": "S5m_wrlywzQ"
       }
     }
+  },
+  "76842af7df2cdc0cde45f907e7723892048b99b6a24d3839f0c0cefd5ec02268": {
+    "source_url": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1063988663396173",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140386534807797",
+        "phase": "publishing",
+        "id": "18086008175735864"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "-l72VVbiorg"
+      }
+    }
   }
 }
