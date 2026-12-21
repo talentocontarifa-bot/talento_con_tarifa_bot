@@ -4303,5 +4303,27 @@
         "id": "wEeJUsTBTPM"
       }
     }
+  },
+  "07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "4641434372789512",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18140261590807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "S5m_wrlywzQ"
+      }
+    }
   }
 }

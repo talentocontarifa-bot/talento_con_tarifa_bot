@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/08/planificar-viaje-ia-chatgpt-gemini-comprobar",
-    "link": "wwwhatsnew.com/2026/11/08/planificar-viaje-ia-chatgpt-gemini-comprobar",
-    "title": "Planificar un viaje con IA sin llevarte sustos: qué hacen bien ChatGPT y Gemini y qué tienes que comprobar tú",
-    "date": "2026-11-08T13:01:16.125Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "blog.n8n.io/spotlight-turbodocx",
     "link": "blog.n8n.io/spotlight-turbodocx",
     "title": "Send contracts for e-signature from n8n, with TurboDocx, Slack approval and SharePoint filing",
@@ -1397,6 +1390,13 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "date": "2026-12-20T23:00:20.909Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "date": "2026-12-21T07:12:38.734Z",
     "channel": "video_news"
   }
 ]
