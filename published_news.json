@@ -1,12 +1,5 @@
 [
   {
-    "url": "blog.n8n.io/spotlight-turbodocx",
-    "link": "blog.n8n.io/spotlight-turbodocx",
-    "title": "Send contracts for e-signature from n8n, with TurboDocx, Slack approval and SharePoint filing",
-    "date": "2026-11-08T18:07:54.599Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "genbeta.com/seguridad/roblox-acusado-descargar-145-gb-modelos-3d-incluido-contenido-para-adultos-para-entrenar-ia-empresa-niega-haber-usado-archivos",
     "link": "genbeta.com/seguridad/roblox-acusado-descargar-145-gb-modelos-3d-incluido-contenido-para-adultos-para-entrenar-ia-empresa-niega-haber-usado-archivos",
     "title": "Roblox, acusado de descargar 145 GB de modelos 3D, incluido contenido para adultos, para entrenar IA. La empresa niega haber usado los archivos",
@@ -1398,5 +1391,12 @@
     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "date": "2026-12-21T07:12:38.734Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/claude-no-te-ayudara-a-fabricar-ia-a-modelos-internos-anthropic",
+    "link": "https://www.xataka.com/robotica-e-ia/claude-no-te-ayudara-a-fabricar-ia-a-modelos-internos-anthropic",
+    "title": "Claude ya no te ayudará a fabricar una IA. A los modelos internos de Anthropic, sí",
+    "date": "2026-12-21T13:03:38.626Z",
+    "channel": "fb_article"
   }
 ]
