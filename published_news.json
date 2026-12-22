@@ -1,12 +1,5 @@
 [
   {
-    "url": "blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon",
-    "link": "blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon",
-    "title": "Build Safer n8n Agents and Workflows with Google Gemini 4 Carbon",
-    "date": "2026-11-10T20:03:58.321Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/pulsar-no-vuelvas-a-preguntar-claude-code-parecia-inofensivo-ha-acabado-filtrando-miles-contrasenas-github",
     "link": "xataka.com/robotica-e-ia/pulsar-no-vuelvas-a-preguntar-claude-code-parecia-inofensivo-ha-acabado-filtrando-miles-contrasenas-github",
     "title": "Pulsar “Sí, y no vuelvas a preguntar” en Claude Code parecía inofensivo. Ha acabado filtrando miles de contraseñas en GitHub",
@@ -1398,5 +1391,12 @@
     "title": "OpenAI lanza Voyager y reserva GPT-Ada, su nuevo modelo, para un grupo de empresas y laboratorios elegidos",
     "date": "2026-12-22T19:44:41.086Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+    "link": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+    "title": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+    "date": "2026-12-22T20:41:30.545Z",
+    "channel": "video_news"
   }
 ]

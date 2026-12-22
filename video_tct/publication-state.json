@@ -4394,5 +4394,27 @@
         "status": "requires_review"
       }
     }
+  },
+  "3630be06c33f5f64cbbb76f6a368a31545eaf51b19d25676a619dae05ca2a1d0": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1701563928048546",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140574418807797",
+        "phase": "publishing",
+        "id": "18162259552520006"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
