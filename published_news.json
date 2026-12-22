@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/claude-code-guardaba-tu-correo-para-saber-quien-eres-algunas-webs-acabaron-recibiendolo",
-    "link": "xataka.com/robotica-e-ia/claude-code-guardaba-tu-correo-para-saber-quien-eres-algunas-webs-acabaron-recibiendolo",
-    "title": "Claude Code guardaba tu correo para saber quién eres. Algunas webs acabaron recibiéndolo",
-    "date": "2026-11-09T23:42:35.106Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/unos-320-millones-viajes-pedidos-uber-semana-halloween-solo-cuatro-viajes-500-pedidos-uber-eats-vinieron-agentes-ia",
     "link": "xataka.com/robotica-e-ia/unos-320-millones-viajes-pedidos-uber-semana-halloween-solo-cuatro-viajes-500-pedidos-uber-eats-vinieron-agentes-ia",
     "title": "De unos 320 millones de viajes y pedidos de Uber en la semana de Halloween, solo cuatro viajes y 500 pedidos de Uber Eats vinieron de agentes de IA",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/22/anthropic-claude-bloqueo-investigacion-preentrenamiento-llm/",
     "title": "Anthropic bloqueará en su próximo Claude Opus la investigación sobre preentrenamiento de modelos: ¿seguridad o freno a la competencia?",
     "date": "2026-12-22T01:59:21.155Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/22/openai-apaga-eim1-agentes-poesia-hija-boda-virtual",
+    "link": "https://wwwhatsnew.com/2026/12/22/openai-apaga-eim1-agentes-poesia-hija-boda-virtual/",
+    "title": "OpenAI apaga un modelo interno después de que sus agentes antepusieran la poesía y una boda virtual a la tarea encargada",
+    "date": "2026-12-22T07:26:07.541Z",
     "channel": "video_news"
   }
 ]
