@@ -1,12 +1,5 @@
 [
   {
-    "url": "blog.n8n.io/meet-nod",
-    "link": "blog.n8n.io/meet-nod",
-    "title": "Meet Nod: a standalone personal agent from n8n Labs that runs on your computer",
-    "date": "2026-11-10T13:01:13.365Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon",
     "link": "blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon",
     "title": "Build Safer n8n Agents and Workflows with Google Gemini 4 Carbon",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
     "title": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
     "date": "2026-12-22T13:02:08.783Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/22/openai-voyager-gpt-ada-acceso-empresas-seleccionadas",
+    "link": "https://wwwhatsnew.com/2026/12/22/openai-voyager-gpt-ada-acceso-empresas-seleccionadas/",
+    "title": "OpenAI lanza Voyager y reserva GPT-Ada, su nuevo modelo, para un grupo de empresas y laboratorios elegidos",
+    "date": "2026-12-22T19:44:41.086Z",
     "channel": "fb_article"
   }
 ]
