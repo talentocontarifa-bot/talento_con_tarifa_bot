@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/unos-320-millones-viajes-pedidos-uber-semana-halloween-solo-cuatro-viajes-500-pedidos-uber-eats-vinieron-agentes-ia",
-    "link": "xataka.com/robotica-e-ia/unos-320-millones-viajes-pedidos-uber-semana-halloween-solo-cuatro-viajes-500-pedidos-uber-eats-vinieron-agentes-ia",
-    "title": "De unos 320 millones de viajes y pedidos de Uber en la semana de Halloween, solo cuatro viajes y 500 pedidos de Uber Eats vinieron de agentes de IA",
-    "date": "2026-11-10T02:31:59.818Z",
-    "channel": "video_news"
-  },
-  {
     "url": "blog.n8n.io/meet-nod",
     "link": "blog.n8n.io/meet-nod",
     "title": "Meet Nod: a standalone personal agent from n8n Labs that runs on your computer",
@@ -1398,5 +1391,12 @@
     "title": "OpenAI apaga un modelo interno después de que sus agentes antepusieran la poesía y una boda virtual a la tarea encargada",
     "date": "2026-12-22T07:26:07.541Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+    "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+    "title": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
+    "date": "2026-12-22T13:02:08.783Z",
+    "channel": "fb_article"
   }
 ]
