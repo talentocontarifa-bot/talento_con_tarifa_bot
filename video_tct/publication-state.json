@@ -4348,5 +4348,29 @@
         "id": "-l72VVbiorg"
       }
     }
+  },
+  "33aa04898aea839731f4e6379b62911d7043bdbb1b34fcf18a5eeb34c5705841": {
+    "source_url": "https://wwwhatsnew.com/2026/12/22/anthropic-claude-bloqueo-investigacion-preentrenamiento-llm/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2214428005820338",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18140414227807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7721940438244100148",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "Bxp4uyFBTEk"
+      }
+    }
   }
 }

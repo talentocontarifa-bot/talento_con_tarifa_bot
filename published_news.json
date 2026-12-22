@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/09/purge-mac-liberar-espacio-apple-intelligence",
-    "link": "wwwhatsnew.com/2026/11/09/purge-mac-liberar-espacio-apple-intelligence",
-    "title": "Purge, la utilidad gratis y de código abierto que libera espacio en tu Mac, incluidos los modelos de IA de Apple",
-    "date": "2026-11-09T22:46:01.873Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/claude-code-guardaba-tu-correo-para-saber-quien-eres-algunas-webs-acabaron-recibiendolo",
     "link": "xataka.com/robotica-e-ia/claude-code-guardaba-tu-correo-para-saber-quien-eres-algunas-webs-acabaron-recibiendolo",
     "title": "Claude Code guardaba tu correo para saber quién eres. Algunas webs acabaron recibiéndolo",
@@ -1397,6 +1390,13 @@
     "link": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
     "title": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
     "date": "2026-12-21T22:22:10.457Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/22/anthropic-claude-bloqueo-investigacion-preentrenamiento-llm",
+    "link": "https://wwwhatsnew.com/2026/12/22/anthropic-claude-bloqueo-investigacion-preentrenamiento-llm/",
+    "title": "Anthropic bloqueará en su próximo Claude Opus la investigación sobre preentrenamiento de modelos: ¿seguridad o freno a la competencia?",
+    "date": "2026-12-22T01:59:21.155Z",
     "channel": "video_news"
   }
 ]
