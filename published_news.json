@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns",
-    "link": "techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns",
-    "title": "Cyberattacks threaten to make open source AI a little less open, Hugging Face exec warns",
-    "date": "2026-11-11T07:38:01.928Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/11/adobe-genstudio-agentes-ia-marketing-coworker",
     "link": "wwwhatsnew.com/2026/11/11/adobe-genstudio-agentes-ia-marketing-coworker",
     "title": "Adobe pone agentes de IA a dirigir campañas de marketing enteras con GenStudio",
@@ -1398,5 +1391,12 @@
     "title": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
     "date": "2026-12-23T07:00:15.612Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+    "link": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+    "title": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+    "date": "2026-12-23T13:02:35.045Z",
+    "channel": "fb_article"
   }
 ]
