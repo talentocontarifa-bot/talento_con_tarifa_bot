@@ -4416,5 +4416,27 @@
         "status": "requires_review"
       }
     }
+  },
+  "8efc915de5baa0aa4fcc268701e6e6e889e222ceb48cfb04b35e7a4bfcaa7e03": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/mejores-modelos-ia-empiezan-a-no-salir-a-venta-para-usarlos-hay-que-recibir-invitacion",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1708858610853941",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18140595925807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "cKZNEPLmcmg"
+      }
+    }
   }
 }
