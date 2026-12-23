@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/11/adobe-genstudio-agentes-ia-marketing-coworker",
-    "link": "wwwhatsnew.com/2026/11/11/adobe-genstudio-agentes-ia-marketing-coworker",
-    "title": "Adobe pone agentes de IA a dirigir campañas de marketing enteras con GenStudio",
-    "date": "2026-11-11T13:01:08.611Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "spanish.entrepreneur.com/noticias/anthropic-recorto-en-cientos-de-miles-de-millones-de-dolares-su-valoracion-para-salir-a-bolsa-cuanto-ganaran-sus-fundadores",
     "link": "spanish.entrepreneur.com/noticias/anthropic-recorto-en-cientos-de-miles-de-millones-de-dolares-su-valoracion-para-salir-a-bolsa-cuanto-ganaran-sus-fundadores",
     "title": "Anthropic recortó en cientos de miles de millones de dólares su valoración para salir a bolsa: ¿cuánto ganarán sus fundadores?",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
     "title": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
     "date": "2026-12-23T13:02:35.045Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/event-driven-workflow-automation",
+    "link": "https://blog.n8n.io/event-driven-workflow-automation/",
+    "title": "How Event-Driven Workflow Automation Works in Production",
+    "date": "2026-12-23T19:23:33.632Z",
     "channel": "fb_article"
   }
 ]
