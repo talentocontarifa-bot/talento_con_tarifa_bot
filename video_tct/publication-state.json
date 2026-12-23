@@ -4461,5 +4461,27 @@
         "id": "iF5hHQDb_g8"
       }
     }
+  },
+  "f79bbfb3290bc6e119ae1fb22c02eddd2dd40ecc68b74f152a5e8b69a9a7348f": {
+    "source_url": "https://wwwhatsnew.com/2026/12/23/openai-gpt-6-2-cyber-parchea-binarios-sin-codigo-fuente-daybreak/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1681958300046347",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140760481807797",
+        "phase": "publishing",
+        "id": "17878695300639996"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }
