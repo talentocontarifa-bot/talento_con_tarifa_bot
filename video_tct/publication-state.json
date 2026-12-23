@@ -4438,5 +4438,28 @@
         "id": "cKZNEPLmcmg"
       }
     }
+  },
+  "9d8033f0311389b852c900180dff0ed7e4a0fb764113032bb2701f34a796e730": {
+    "source_url": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1434088685222366",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140643532807797",
+        "phase": "publishing",
+        "id": "17936529876428188"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "iF5hHQDb_g8"
+      }
+    }
   }
 }
