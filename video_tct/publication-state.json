@@ -4483,5 +4483,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16": {
+    "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1713685636866525",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140785591807797",
+        "phase": "publishing",
+        "id": "18123935353998139"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7722654213586831378",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "jRFkr_LKag0"
+      }
+    }
   }
 }

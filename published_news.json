@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/11/adobe-agentes-ia-mcp-photoshop-premiere-firefly",
-    "link": "wwwhatsnew.com/2026/11/11/adobe-agentes-ia-mcp-photoshop-premiere-firefly",
-    "title": "Adobe mete agentes de IA en Photoshop, Premiere y Firefly, y abre sus apps a ChatGPT, Claude y Gemini",
-    "date": "2026-11-11T21:42:02.051Z",
-    "channel": "video_news"
-  },
-  {
     "url": "simonwillison.net/2026/nov/11/gemini-decisions-api",
     "link": "simonwillison.net/2026/nov/11/gemini-decisions-api",
     "title": "Gemini Decisions API",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/23/openai-gpt-6-2-cyber-parchea-binarios-sin-codigo-fuente-daybreak/",
     "title": "OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seguridad y los parchea incluso sin tener el código fuente",
     "date": "2026-12-23T20:21:44.087Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "date": "2026-12-23T23:57:05.905Z",
     "channel": "video_news"
   }
 ]
