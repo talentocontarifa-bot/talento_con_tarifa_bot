@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-    "link": "theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-    "title": "United won’t let your AI agent book your flight",
-    "date": "2026-11-12T08:05:21.439Z",
-    "channel": "video_news"
-  },
-  {
     "url": "github.com/googlechrome/modern-web-guidance",
     "link": "github.com/googlechrome/modern-web-guidance",
     "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
@@ -1398,5 +1391,12 @@
     "title": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
     "date": "2026-12-24T07:12:25.522Z",
     "channel": "video_news"
+  },
+  {
+    "url": "blog.n8n.io/mulesoft-alternatives",
+    "link": "https://blog.n8n.io/mulesoft-alternatives/",
+    "title": "MuleSoft Alternatives: 6 Platforms To Evaluate",
+    "date": "2026-12-24T13:06:11.641Z",
+    "channel": "fb_article"
   }
 ]
