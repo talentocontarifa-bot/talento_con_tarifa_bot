@@ -4508,5 +4508,30 @@
         "id": "jRFkr_LKag0"
       }
     }
+  },
+  "9a237482716cc3b01184a74bd3d397068a7f1bd9d082f838ea1e302e61cb9ab7": {
+    "source_url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "27458444123853269",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140840296807797",
+        "phase": "publishing",
+        "id": "18501755413119102"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7722765682123147285",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "dzJvOobT7qk"
+      }
+    }
   }
 }

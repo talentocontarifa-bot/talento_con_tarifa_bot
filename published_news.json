@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/11/gemini-decisions-api",
-    "link": "simonwillison.net/2026/nov/11/gemini-decisions-api",
-    "title": "Gemini Decisions API",
-    "date": "2026-11-12T01:46:48.909Z",
-    "channel": "video_news"
-  },
-  {
     "url": "theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
     "link": "theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
     "title": "United won’t let your AI agent book your flight",
@@ -1397,6 +1390,13 @@
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "date": "2026-12-23T23:57:05.905Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad",
+    "link": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+    "title": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
+    "date": "2026-12-24T07:12:25.522Z",
     "channel": "video_news"
   }
 ]
