@@ -4555,5 +4555,27 @@
         "status": "requires_review"
       }
     }
+  },
+  "aafd1d8444a294eb23e1c7eb8f30132ce99536f3c9c5eeee57d694843d37da58": {
+    "source_url": "https://news.ycombinator.com/item?id=51039208",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2582150145597263",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18140986951807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "tANiIcet32A"
+      }
+    }
   }
 }
