@@ -4533,5 +4533,27 @@
         "id": "dzJvOobT7qk"
       }
     }
+  },
+  "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042": {
+    "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1780385039724036",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18140961424807797",
+        "phase": "publishing",
+        "id": "18105845111545203"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

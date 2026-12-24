@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit",
-    "link": "techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit",
-    "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-    "date": "2026-11-12T20:31:27.752Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question",
     "link": "techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question",
     "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
@@ -1398,5 +1391,12 @@
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "date": "2026-12-24T19:18:10.310Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "title": "AI agents are asking questions about their consciousness",
+    "date": "2026-12-24T20:26:39.631Z",
+    "channel": "video_news"
   }
 ]
