@@ -1,12 +1,5 @@
 [
   {
-    "url": "github.com/googlechrome/modern-web-guidance",
-    "link": "github.com/googlechrome/modern-web-guidance",
-    "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-    "date": "2026-11-12T13:02:06.584Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit",
     "link": "techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit",
     "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
@@ -1397,6 +1390,13 @@
     "link": "https://blog.n8n.io/mulesoft-alternatives/",
     "title": "MuleSoft Alternatives: 6 Platforms To Evaluate",
     "date": "2026-12-24T13:06:11.641Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "date": "2026-12-24T19:18:10.310Z",
     "channel": "fb_article"
   }
 ]
