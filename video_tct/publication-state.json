@@ -4622,5 +4622,30 @@
         "status": "requires_review"
       }
     }
+  },
+  "a4d9da31792c6f8cb5902679c2b97bcda3cb1b0b1893cb0745f9ed395508412c": {
+    "source_url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2264012454997795",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141192412807797",
+        "phase": "publishing",
+        "id": "18113257673571976"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7723391754557114375",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "ujWYg8hl2VI"
+      }
+    }
   }
 }
