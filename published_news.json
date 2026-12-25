@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/seguridad/claude-tambien-se-cae-todo-mundo-se-suma-al-caos-outlook-teams",
-    "link": "xataka.com/seguridad/claude-tambien-se-cae-todo-mundo-se-suma-al-caos-outlook-teams",
-    "title": "Claude también se cae en todo el mundo y se suma al caos de Outlook y Teams",
-    "date": "2026-11-13T20:08:07.482Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation",
     "link": "techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation",
     "title": "AI agent startup LangChain hits $3B valuation",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/25/cloudflare-llamadas-respuesta-incidentes-3000-ataques-agentes-ia/",
     "title": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
     "date": "2026-12-25T13:01:21.678Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada",
+    "link": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada/",
+    "title": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
+    "date": "2026-12-25T19:06:12.531Z",
     "channel": "fb_article"
   }
 ]
