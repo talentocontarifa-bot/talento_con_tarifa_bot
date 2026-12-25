@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/12/llm-gemini",
-    "link": "simonwillison.net/2026/nov/12/llm-gemini",
-    "title": "llm-gemini 0.37",
-    "date": "2026-11-13T00:49:38.954Z",
-    "channel": "video_news"
-  },
-  {
     "url": "blog.n8n.io/new-in-n8n-public-api-rate-limits-that-keep-every-team-on-your-instance-running",
     "link": "blog.n8n.io/new-in-n8n-public-api-rate-limits-that-keep-every-team-on-your-instance-running",
     "title": "New in n8n: Public API rate limits that keep every team on your instance running",
@@ -1397,6 +1390,13 @@
     "link": "https://news.ycombinator.com/item?id=51039208",
     "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
     "date": "2026-12-24T23:53:00.658Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos",
+    "link": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
+    "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
+    "date": "2026-12-25T07:32:31.058Z",
     "channel": "video_news"
   }
 ]

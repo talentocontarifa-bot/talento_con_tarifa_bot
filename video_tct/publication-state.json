@@ -4577,5 +4577,29 @@
         "id": "tANiIcet32A"
       }
     }
+  },
+  "8bfded8f6c916872e4628764ce3f76b5bc26afbbe4eb5d401e1904d3d020cb3a": {
+    "source_url": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "30400648672866569",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18141059053807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7723141463311468565",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "MTR-G9VWhnI"
+      }
+    }
   }
 }
