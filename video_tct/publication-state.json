@@ -4601,5 +4601,26 @@
         "id": "MTR-G9VWhnI"
       }
     }
+  },
+  "0dd7dd9be9de4485ca16b2977903ed9d6270fc4e319650df49cecd0c86398ef8": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1193463430103946",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18141172597807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

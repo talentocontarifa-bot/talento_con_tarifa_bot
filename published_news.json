@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation",
-    "link": "techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation",
-    "title": "AI agent startup LangChain hits $3B valuation",
-    "date": "2026-11-13T21:08:29.822Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/google-cree-haber-dado-santo-grial-ia-gemini-4-hydrogen-rapido-bueno-casi-barato",
     "link": "xataka.com/robotica-e-ia/google-cree-haber-dado-santo-grial-ia-gemini-4-hydrogen-rapido-bueno-casi-barato",
     "title": "Google cree haber dado con el santo grial de la IA: Gemini 4 Hydrogen es rápido, bueno y (casi) barato",
@@ -1398,5 +1391,12 @@
     "title": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
     "date": "2026-12-25T19:06:12.531Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+    "link": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+    "title": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
+    "date": "2026-12-25T20:23:11.351Z",
+    "channel": "video_news"
   }
 ]
