@@ -4672,5 +4672,27 @@
         "id": "rXlAKLUy6jY"
       }
     }
+  },
+  "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72": {
+    "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1795623954869982",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141343117807797",
+        "phase": "publishing",
+        "id": "17888850417528734"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "requires_review"
+      }
+    }
   }
 }

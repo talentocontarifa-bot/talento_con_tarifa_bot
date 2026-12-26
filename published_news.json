@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-    "link": "theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-    "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-    "date": "2026-11-14T19:38:14.591Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
     "link": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
     "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
@@ -1398,5 +1391,12 @@
     "title": "La IA está cambiando tus decisiones de compra y estas son otras 4 tendencias del comercio minorista para 2027",
     "date": "2026-12-26T17:53:16.937Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "date": "2026-12-26T19:17:20.304Z",
+    "channel": "video_news"
   }
 ]
