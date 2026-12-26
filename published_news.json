@@ -1,12 +1,5 @@
 [
   {
-    "url": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-    "link": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-    "date": "2026-11-14T23:31:54.179Z",
-    "channel": "video_news"
-  },
-  {
     "url": "simonwillison.net/2026/nov/14/datasette-llm",
     "link": "simonwillison.net/2026/nov/14/datasette-llm",
     "title": "datasette-llm 0.1a11",
@@ -1397,6 +1390,13 @@
     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "date": "2026-12-26T19:17:20.304Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "date": "2026-12-26T23:16:16.949Z",
     "channel": "video_news"
   }
 ]

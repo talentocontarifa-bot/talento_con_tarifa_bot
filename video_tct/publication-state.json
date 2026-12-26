@@ -4694,5 +4694,28 @@
         "status": "requires_review"
       }
     }
+  },
+  "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf": {
+    "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1880692399797046",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141368767807797",
+        "phase": "publishing",
+        "id": "17960545044033356"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "ZdcD3lsF7_w"
+      }
+    }
   }
 }
