@@ -1,12 +1,5 @@
 [
   {
-    "url": "claude.com/resources/articles/projects-redesigned",
-    "link": "claude.com/resources/articles/projects-redesigned",
-    "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
-    "date": "2026-11-14T18:33:18.319Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
     "link": "theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
     "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
     "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
     "date": "2026-12-26T13:08:14.286Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "spanish.entrepreneur.com/iniciar-un-negocio/marketing/la-ia-esta-cambiando-tus-decisiones-de-compra-y-estas-son-otras-4-tendencias-del-comercio-minorista-para-2027",
+    "link": "https://spanish.entrepreneur.com/iniciar-un-negocio/marketing/la-ia-esta-cambiando-tus-decisiones-de-compra-y-estas-son-otras-4-tendencias-del-comercio-minorista-para-2027",
+    "title": "La IA está cambiando tus decisiones de compra y estas son otras 4 tendencias del comercio minorista para 2027",
+    "date": "2026-12-26T17:53:16.937Z",
     "channel": "fb_article"
   }
 ]
