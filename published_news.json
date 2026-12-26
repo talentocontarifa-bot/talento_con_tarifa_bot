@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/procesadores/amd-ha-presentado-nueva-gama-procesadores-que-apuntan-a-donde-estan-sufriendo-centros-datos-a-agentes-ia",
-    "link": "xataka.com/procesadores/amd-ha-presentado-nueva-gama-procesadores-que-apuntan-a-donde-estan-sufriendo-centros-datos-a-agentes-ia",
-    "title": "AMD ha presentado una nueva gama de procesadores que apuntan a dónde más están sufriendo los centros de datos: a los agentes de IA",
-    "date": "2026-11-14T13:01:02.548Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "claude.com/resources/articles/projects-redesigned",
     "link": "claude.com/resources/articles/projects-redesigned",
     "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
@@ -1398,5 +1391,12 @@
     "title": "Quoting Sholto Douglas, Anthropic",
     "date": "2026-12-26T07:05:59.834Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+    "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+    "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+    "date": "2026-12-26T13:08:14.286Z",
+    "channel": "fb_article"
   }
 ]
