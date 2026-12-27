@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/16/chatgpt-generar-editar-gifs-images-2-6",
-    "link": "wwwhatsnew.com/2026/11/16/chatgpt-generar-editar-gifs-images-2-6",
-    "title": "ChatGPT ya genera y edita GIFs animados, y no necesitas pagar para probarlo",
-    "date": "2026-11-16T07:47:36.880Z",
-    "channel": "video_news"
-  },
-  {
     "url": "blog.n8n.io/ai-made-integrations-the-vendors-problem",
     "link": "blog.n8n.io/ai-made-integrations-the-vendors-problem",
     "title": "AI made integrations the vendor’s problem",
@@ -1397,6 +1390,13 @@
     "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
     "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
     "date": "2026-12-27T19:22:02.073Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "date": "2026-12-27T23:36:28.333Z",
     "channel": "video_news"
   }
 ]

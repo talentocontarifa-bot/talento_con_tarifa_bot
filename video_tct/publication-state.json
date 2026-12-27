@@ -4764,5 +4764,28 @@
         "id": "b1yzNTe0XB4"
       }
     }
+  },
+  "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b": {
+    "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "29644902788496061",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141553801807797",
+        "phase": "publishing",
+        "id": "17957175048053865"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "KIwaO2Abx14"
+      }
+    }
   }
 }
