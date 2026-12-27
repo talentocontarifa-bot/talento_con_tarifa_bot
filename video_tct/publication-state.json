@@ -4740,5 +4740,29 @@
         "id": "_RDSZ9wXSsg"
       }
     }
+  },
+  "44c2a97e0d115e5499ee1db2b1223e229cbf7292d8860df21cf177526d5d919b": {
+    "source_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1514422614126410",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18141527710807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7724067119322662933",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "b1yzNTe0XB4"
+      }
+    }
   }
 }
