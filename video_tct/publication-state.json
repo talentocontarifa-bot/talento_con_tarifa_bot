@@ -4717,5 +4717,28 @@
         "id": "ZdcD3lsF7_w"
       }
     }
+  },
+  "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca": {
+    "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2626575504516033",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141425230807797",
+        "phase": "publishing",
+        "id": "18130807003912271"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "_RDSZ9wXSsg"
+      }
+    }
   }
 }

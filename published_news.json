@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/14/datasette-llm",
-    "link": "simonwillison.net/2026/nov/14/datasette-llm",
-    "title": "datasette-llm 0.1a11",
-    "date": "2026-11-15T07:42:39.041Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/ia-rentable-2027-no-va-a-explicarnos-nada-solo-nos-dara-respuestas-como-0-82-0-16",
     "link": "xataka.com/robotica-e-ia/ia-rentable-2027-no-va-a-explicarnos-nada-solo-nos-dara-respuestas-como-0-82-0-16",
     "title": "La IA más rentable de 2027 no va a explicarnos nada. Solo nos dará respuestas como un 0,82 o un 0,16",
@@ -1397,6 +1390,13 @@
     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "date": "2026-12-26T23:16:16.949Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "date": "2026-12-27T06:58:20.222Z",
     "channel": "video_news"
   }
 ]
