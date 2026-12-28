@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/16/copilot-recall-windows-11-datos-desactivar-desinstalar",
-    "link": "wwwhatsnew.com/2026/11/16/copilot-recall-windows-11-datos-desactivar-desinstalar",
-    "title": "Copilot y Recuerdos (Recall) en Windows 11: qué hacen, qué datos guardan y cómo desactivarlos o desinstalarlos",
-    "date": "2026-11-16T23:39:36.566Z",
-    "channel": "video_news"
-  },
-  {
     "url": "simonwillison.net/2026/nov/16/llm",
     "link": "simonwillison.net/2026/nov/16/llm",
     "title": "llm 0.37.3",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
     "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
     "date": "2026-12-28T13:02:11.659Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "date": "2026-12-28T23:04:45.900Z",
     "channel": "fb_article"
   }
 ]
