@@ -1,12 +1,5 @@
 [
   {
-    "url": "blog.n8n.io/ai-made-integrations-the-vendors-problem",
-    "link": "blog.n8n.io/ai-made-integrations-the-vendors-problem",
-    "title": "AI made integrations the vendor’s problem",
-    "date": "2026-11-16T13:01:07.351Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "spanish.entrepreneur.com/emprendedores/el-cibercrimen-ya-utiliza-agentes-de-ia-esta-preparada-tu-empresa",
     "link": "spanish.entrepreneur.com/emprendedores/el-cibercrimen-ya-utiliza-agentes-de-ia-esta-preparada-tu-empresa",
     "title": "El cibercrimen ya utiliza agentes de IA. ¿Está preparada tu empresa?",
@@ -1397,6 +1390,13 @@
     "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
     "date": "2026-12-27T23:36:28.333Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+    "link": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+    "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
+    "date": "2026-12-28T07:53:03.642Z",
     "channel": "video_news"
   }
 ]

@@ -4787,5 +4787,28 @@
         "id": "KIwaO2Abx14"
       }
     }
+  },
+  "70400d4f643f7cd941c2cf7ae3e9d15244dbfbd8e626d249528a8de8384e3c8d": {
+    "source_url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "4198540923773509",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141609652807797",
+        "phase": "publishing",
+        "id": "18037892177914574"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "Dmh4Sm2BjCo"
+      }
+    }
   }
 }
