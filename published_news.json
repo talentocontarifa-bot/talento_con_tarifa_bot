@@ -1,12 +1,5 @@
 [
   {
-    "url": "spanish.entrepreneur.com/emprendedores/el-cibercrimen-ya-utiliza-agentes-de-ia-esta-preparada-tu-empresa",
-    "link": "spanish.entrepreneur.com/emprendedores/el-cibercrimen-ya-utiliza-agentes-de-ia-esta-preparada-tu-empresa",
-    "title": "El cibercrimen ya utiliza agentes de IA. ¿Está preparada tu empresa?",
-    "date": "2026-11-16T22:36:26.029Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/16/copilot-recall-windows-11-datos-desactivar-desinstalar",
     "link": "wwwhatsnew.com/2026/11/16/copilot-recall-windows-11-datos-desactivar-desinstalar",
     "title": "Copilot y Recuerdos (Recall) en Windows 11: qué hacen, qué datos guardan y cómo desactivarlos o desinstalarlos",
@@ -1398,5 +1391,12 @@
     "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
     "date": "2026-12-28T07:53:03.642Z",
     "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+    "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+    "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+    "date": "2026-12-28T13:02:11.659Z",
+    "channel": "fb_article"
   }
 ]
