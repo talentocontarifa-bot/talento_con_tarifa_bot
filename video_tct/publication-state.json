@@ -4810,5 +4810,30 @@
         "id": "Dmh4Sm2BjCo"
       }
     }
+  },
+  "d46f849dd1486e53dd9d70c9a7387ead027114a98e550498964c3d0169662ea4": {
+    "source_url": "https://huggingface.co/models?trending_date=2026-12-29",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1220560437197558",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141727828807797",
+        "phase": "publishing",
+        "id": "17926584522551226"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7724511858971215893",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "MVHvzUWloSA"
+      }
+    }
   }
 }
