@@ -4882,5 +4882,28 @@
         "id": "rb8JE7MIDN4"
       }
     }
+  },
+  "9fe6c6812487e3ff5521eaa43ea77fddc03a5687cb13de7a163c52da94710b46": {
+    "source_url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1925521021943349",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141905707807797",
+        "phase": "publishing",
+        "id": "17961034728034495"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "zx06mvk0Hxc"
+      }
+    }
   }
 }

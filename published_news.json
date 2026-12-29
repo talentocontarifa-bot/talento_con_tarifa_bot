@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/17/gpt62-astra-and-sol",
-    "link": "simonwillison.net/2026/nov/17/gpt62-astra-and-sol",
-    "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-    "date": "2026-11-17T22:47:30.678Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
     "link": "techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
     "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
@@ -1398,5 +1391,12 @@
     "title": "Google añade salvaguardas a Gemini para impedir que se use contra la criptografía de uso generalizado",
     "date": "2026-12-29T20:31:51.446Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+    "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+    "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+    "date": "2026-12-29T21:43:24.133Z",
+    "channel": "video_news"
   }
 ]
