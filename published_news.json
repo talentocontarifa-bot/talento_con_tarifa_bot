@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/alguien-ha-creado-modelo-ia-que-disquete-funciona-486-ms-dos-ha-programado-otra-ia",
-    "link": "xataka.com/robotica-e-ia/alguien-ha-creado-modelo-ia-que-disquete-funciona-486-ms-dos-ha-programado-otra-ia",
-    "title": "Alguien ha creado un modelo de IA que cabe en un disquete y funciona en un 486 con MS-DOS. Lo ha programado otra IA",
-    "date": "2026-11-17T21:30:45.155Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "simonwillison.net/2026/nov/17/gpt62-astra-and-sol",
     "link": "simonwillison.net/2026/nov/17/gpt62-astra-and-sol",
     "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/29/mistral-ai-confirma-ciberataque-noviembre-entornos-vibe-sandbox/",
     "title": "Mistral AI confirma un ciberataque de noviembre contra entornos de trabajo de su asistente Vibe",
     "date": "2026-12-29T13:02:05.687Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/29/google-gemini-salvaguardas-criptoanalisis-carbon-neon-criptografia",
+    "link": "https://wwwhatsnew.com/2026/12/29/google-gemini-salvaguardas-criptoanalisis-carbon-neon-criptografia/",
+    "title": "Google añade salvaguardas a Gemini para impedir que se use contra la criptografía de uso generalizado",
+    "date": "2026-12-29T20:31:51.446Z",
     "channel": "fb_article"
   }
 ]
