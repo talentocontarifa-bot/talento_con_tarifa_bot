@@ -4859,5 +4859,28 @@
         "id": "lng2KhyugMw"
       }
     }
+  },
+  "253a7835f2b990457fa363459628a7b6055d47bd3cdb374d69355fde3cccd86e": {
+    "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2230948647777282",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141786865807797",
+        "phase": "publishing",
+        "id": "17982045357178111"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "rb8JE7MIDN4"
+      }
+    }
   }
 }

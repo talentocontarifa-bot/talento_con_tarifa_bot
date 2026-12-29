@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/google-tiene-idea-programar-ia-gaste-que-modelo-caro-solo-piense-barato-haga-trabajo",
-    "link": "xataka.com/robotica-e-ia/google-tiene-idea-programar-ia-gaste-que-modelo-caro-solo-piense-barato-haga-trabajo",
-    "title": "Google tiene una idea para que programar con IA gaste menos: que el modelo caro solo piense y el barato haga el trabajo",
-    "date": "2026-11-17T08:59:51.653Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion",
     "link": "techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion",
     "title": "OpenAI will embed safety researchers to investigate AI subversion",
@@ -1397,6 +1390,13 @@
     "link": "https://blog.n8n.io/muse-alternatives/",
     "title": "11 Muse Alternatives Compared: Which One Works Best for You?",
     "date": "2026-12-29T02:43:08.290Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "date": "2026-12-29T08:01:00.028Z",
     "channel": "video_news"
   }
 ]
