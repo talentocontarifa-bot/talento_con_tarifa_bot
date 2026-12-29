@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/16/llm",
-    "link": "simonwillison.net/2026/nov/16/llm",
-    "title": "llm 0.37.3",
-    "date": "2026-11-17T02:43:35.105Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/google-tiene-idea-programar-ia-gaste-que-modelo-caro-solo-piense-barato-haga-trabajo",
     "link": "xataka.com/robotica-e-ia/google-tiene-idea-programar-ia-gaste-que-modelo-caro-solo-piense-barato-haga-trabajo",
     "title": "Google tiene una idea para que programar con IA gaste menos: que el modelo caro solo piense y el barato haga el trabajo",
@@ -1398,5 +1391,12 @@
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "date": "2026-12-28T23:04:45.900Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "blog.n8n.io/muse-alternatives",
+    "link": "https://blog.n8n.io/muse-alternatives/",
+    "title": "11 Muse Alternatives Compared: Which One Works Best for You?",
+    "date": "2026-12-29T02:43:08.290Z",
+    "channel": "video_news"
   }
 ]
