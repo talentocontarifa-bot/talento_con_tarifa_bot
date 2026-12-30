@@ -4954,5 +4954,30 @@
         "id": "lz2YNf8TJR4"
       }
     }
+  },
+  "8f45fa5aa64ee417a569c3402cb5c9d7d4789ee2bcfa33b9afb0ca313e9c22bb": {
+    "source_url": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "3188465628161604",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18142081138807797",
+        "phase": "publishing",
+        "id": "17996903708858514"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7725206762215737365",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "g2q907NXtpQ"
+      }
+    }
   }
 }
