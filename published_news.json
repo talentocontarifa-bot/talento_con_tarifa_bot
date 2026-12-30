@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents",
-    "link": "techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents",
-    "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
-    "date": "2026-11-18T13:02:06.314Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/18/newcore-grok-bot-acceso-correo-apps-sin-permiso",
     "link": "wwwhatsnew.com/2026/11/18/newcore-grok-bot-acceso-correo-apps-sin-permiso",
     "title": "NewCore acusa a Grok Bot de intentar entrar en el correo y las apps de trabajo sin que nadie se lo pidiera",
@@ -1398,5 +1391,12 @@
     "title": "Google confirma que un atacante copió código de dos modelos de Gemini 4 en un entorno de pruebas",
     "date": "2026-12-30T07:46:56.238Z",
     "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/30/audiencia-ia-congreso-eeuu-9-febrero-altman-amodei-musk-pichai-zuckerberg",
+    "link": "https://wwwhatsnew.com/2026/12/30/audiencia-ia-congreso-eeuu-9-febrero-altman-amodei-musk-pichai-zuckerberg/",
+    "title": "El Congreso de EE. UU. cita a Altman, Amodei, Musk, Pichai y Zuckerberg el 9 de febrero para hablar de IA",
+    "date": "2026-12-30T13:02:26.405Z",
+    "channel": "fb_article"
   }
 ]
