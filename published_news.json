@@ -1,12 +1,5 @@
 [
   {
-    "url": "techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
-    "link": "techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
-    "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-    "date": "2026-11-18T01:58:59.187Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/18/apple-macos-27-3-controles-agentes-ia-archivos",
     "link": "wwwhatsnew.com/2026/11/18/apple-macos-27-3-controles-agentes-ia-archivos",
     "title": "Apple añade nuevos controles en macOS para frenar el acceso de los agentes de IA a tus archivos",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
     "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
     "date": "2026-12-29T21:43:24.133Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+    "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+    "title": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+    "date": "2026-12-30T01:03:22.388Z",
     "channel": "video_news"
   }
 ]

@@ -4905,5 +4905,29 @@
         "id": "zx06mvk0Hxc"
       }
     }
+  },
+  "b8f5efa16ba427d7d94e4a1f496605ec2f533821fde537db291289aae2828d02": {
+    "source_url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2119030449485303",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18141928096807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7724897139679447048",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "fn5-ck8k1v0"
+      }
+    }
   }
 }
