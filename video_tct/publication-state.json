@@ -4929,5 +4929,30 @@
         "id": "fn5-ck8k1v0"
       }
     }
+  },
+  "a4433d22f88efc39ea23f277fb89056e2df094d86cd7d6cf1311535972c8b8cd": {
+    "source_url": "https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2743141842869761",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18141980389807797",
+        "phase": "publishing",
+        "id": "18070830908797606"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7725001195169073204",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "lz2YNf8TJR4"
+      }
+    }
   }
 }

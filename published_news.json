@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/18/apple-macos-27-3-controles-agentes-ia-archivos",
-    "link": "wwwhatsnew.com/2026/11/18/apple-macos-27-3-controles-agentes-ia-archivos",
-    "title": "Apple añade nuevos controles en macOS para frenar el acceso de los agentes de IA a tus archivos",
-    "date": "2026-11-18T08:22:16.876Z",
-    "channel": "video_news"
-  },
-  {
     "url": "techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents",
     "link": "techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents",
     "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
     "title": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
     "date": "2026-12-30T01:03:22.388Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas",
+    "link": "https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/",
+    "title": "Google confirma que un atacante copió código de dos modelos de Gemini 4 en un entorno de pruebas",
+    "date": "2026-12-30T07:46:56.238Z",
     "channel": "video_news"
   }
 ]
