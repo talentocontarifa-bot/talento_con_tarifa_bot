@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-    "link": "theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-    "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
-    "date": "2026-11-19T21:04:14.761Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
     "link": "theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
     "title": "Apple is hiring engineers to build its own AI agent",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
     "title": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
     "date": "2026-12-31T13:02:29.414Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+    "link": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+    "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+    "date": "2026-12-31T20:21:42.247Z",
     "channel": "fb_article"
   }
 ]
