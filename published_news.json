@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/robotica-e-ia/google-quiere-que-gemini-4-neon-sea-tu-modelo-para-casi-todo-rapido-que-carbon-barato-tarea",
-    "link": "xataka.com/robotica-e-ia/google-quiere-que-gemini-4-neon-sea-tu-modelo-para-casi-todo-rapido-que-carbon-barato-tarea",
-    "title": "Google quiere que Gemini 4 Neon sea tu modelo para casi todo: más rápido que Carbon y más barato por tarea",
-    "date": "2026-11-19T13:04:35.571Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
     "link": "theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
     "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
@@ -1398,5 +1391,12 @@
     "title": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
     "date": "2026-12-31T07:49:06.963Z",
     "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar",
+    "link": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
+    "title": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
+    "date": "2026-12-31T13:02:29.414Z",
+    "channel": "fb_article"
   }
 ]
