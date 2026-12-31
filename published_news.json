@@ -1,12 +1,5 @@
 [
   {
-    "url": "theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-    "link": "theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-    "title": "Apple is hiring engineers to build its own AI agent",
-    "date": "2026-11-19T22:34:06.802Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/19/gemini-4-neon-google-modelo-coste-benchmarks",
     "link": "wwwhatsnew.com/2026/11/19/gemini-4-neon-google-modelo-coste-benchmarks",
     "title": "Gemini 4 Neon: Google estrena el modelo que busca el punto medio entre potencia y coste",
@@ -1398,5 +1391,12 @@
     "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
     "date": "2026-12-31T20:21:42.247Z",
     "channel": "fb_article"
+  },
+  {
+    "url": "genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+    "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+    "title": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
+    "date": "2026-12-31T21:12:36.617Z",
+    "channel": "video_news"
   }
 ]
