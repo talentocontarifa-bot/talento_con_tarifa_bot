@@ -1,12 +1,5 @@
 [
   {
-    "url": "simonwillison.net/2026/nov/18/llm-gemini",
-    "link": "simonwillison.net/2026/nov/18/llm-gemini",
-    "title": "llm-gemini 0.38",
-    "date": "2026-11-19T08:33:14.400Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/robotica-e-ia/google-quiere-que-gemini-4-neon-sea-tu-modelo-para-casi-todo-rapido-que-carbon-barato-tarea",
     "link": "xataka.com/robotica-e-ia/google-quiere-que-gemini-4-neon-sea-tu-modelo-para-casi-todo-rapido-que-carbon-barato-tarea",
     "title": "Google quiere que Gemini 4 Neon sea tu modelo para casi todo: más rápido que Carbon y más barato por tarea",
@@ -1397,6 +1390,13 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "date": "2026-12-31T00:46:29.890Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+    "link": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+    "title": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
+    "date": "2026-12-31T07:49:06.963Z",
     "channel": "video_news"
   }
 ]
