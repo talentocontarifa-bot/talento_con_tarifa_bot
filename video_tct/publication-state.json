@@ -4979,5 +4979,28 @@
         "id": "g2q907NXtpQ"
       }
     }
+  },
+  "d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1532782918723073",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18142106353807797",
+        "phase": "publishing",
+        "id": "17952551364382215"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "e2IisI4wQ4k"
+      }
+    }
   }
 }
