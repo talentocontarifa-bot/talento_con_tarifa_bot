@@ -5096,5 +5096,30 @@
         "id": "AZz9MpbyaV0"
       }
     }
+  },
+  "84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210": {
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "2442531019613930",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18142573603807797",
+        "phase": "publishing",
+        "id": "18136534174835566"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7725957267644549128",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "Jjpnxyld6g0"
+      }
+    }
   }
 }
