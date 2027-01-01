@@ -1,12 +1,5 @@
 [
   {
-    "url": "spanish.entrepreneur.com/noticias/anthropic-rompe-todos-los-records-con-su-salida-a-bolsa-de-81300-millones-de-dolares-quienes-ganan-y-quienes-se-quedaron-fuera",
-    "link": "spanish.entrepreneur.com/noticias/anthropic-rompe-todos-los-records-con-su-salida-a-bolsa-de-81300-millones-de-dolares-quienes-ganan-y-quienes-se-quedaron-fuera",
-    "title": "Anthropic rompe todos los récords con su salida a bolsa de $81,300 millones de dólares: quiénes ganan y quiénes se quedaron fuera",
-    "date": "2026-11-20T20:50:05.771Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you",
     "link": "techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you",
     "title": "Google gives Gemini the ability to use your Mac for you",
@@ -1397,6 +1390,13 @@
     "link": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
     "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
     "date": "2027-01-01T13:01:46.802Z",
+    "channel": "fb_article"
+  },
+  {
+    "url": "spanish.entrepreneur.com/tecnologia/los-usuarios-ya-recurren-a-agentes-de-ia-para-resolver-asuntos-de-servicio-al-cliente-las-empresas-buscan-adaptarse",
+    "link": "https://spanish.entrepreneur.com/tecnologia/los-usuarios-ya-recurren-a-agentes-de-ia-para-resolver-asuntos-de-servicio-al-cliente-las-empresas-buscan-adaptarse",
+    "title": "Los usuarios ya recurren a agentes de IA para resolver asuntos de servicio al cliente. Las empresas buscan adaptarse",
+    "date": "2027-01-01T20:39:06.478Z",
     "channel": "fb_article"
   }
 ]
