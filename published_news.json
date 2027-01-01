@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/20/anthropic-ipo-nasdaq-mayor-salida-bolsa-historia",
-    "link": "wwwhatsnew.com/2026/11/20/anthropic-ipo-nasdaq-mayor-salida-bolsa-historia",
-    "title": "Anthropic debuta en el Nasdaq con la mayor salida a bolsa de la historia, y una paradoja de fondo",
-    "date": "2026-11-20T08:15:49.501Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/20/canva-desactivar-funciones-ia-generativa-interruptor",
     "link": "wwwhatsnew.com/2026/11/20/canva-desactivar-funciones-ia-generativa-interruptor",
     "title": "Canva permitirá apagar casi todas sus funciones de IA generativa, y hasta reducir cuánta aparece en tu biblioteca",
@@ -1397,6 +1390,13 @@
     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
     "title": "Grok 5 and River-1-Base",
     "date": "2027-01-01T01:04:31.954Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+    "link": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+    "title": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+    "date": "2027-01-01T07:59:14.987Z",
     "channel": "video_news"
   }
 ]

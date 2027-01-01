@@ -5072,5 +5072,29 @@
         "id": "vW1ksB9W-B8"
       }
     }
+  },
+  "d88c2a8687c61fbb79a02d3dde811e0728cae7ed1ac131c074b7213ecd93cc66": {
+    "source_url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "3413149408855367",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18142445710807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7725744881754392594",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "AZz9MpbyaV0"
+      }
+    }
   }
 }
