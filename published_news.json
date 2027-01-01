@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/19/gemini-4-neon-google-modelo-coste-benchmarks",
-    "link": "wwwhatsnew.com/2026/11/19/gemini-4-neon-google-modelo-coste-benchmarks",
-    "title": "Gemini 4 Neon: Google estrena el modelo que busca el punto medio entre potencia y coste",
-    "date": "2026-11-20T01:31:57.253Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/20/anthropic-ipo-nasdaq-mayor-salida-bolsa-historia",
     "link": "wwwhatsnew.com/2026/11/20/anthropic-ipo-nasdaq-mayor-salida-bolsa-historia",
     "title": "Anthropic debuta en el Nasdaq con la mayor salida a bolsa de la historia, y una paradoja de fondo",
@@ -1397,6 +1390,13 @@
     "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
     "title": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
     "date": "2026-12-31T21:12:36.617Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "simonwillison.net/2026/dec/31/grok-5-river-1",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "title": "Grok 5 and River-1-Base",
+    "date": "2027-01-01T01:04:31.954Z",
     "channel": "video_news"
   }
 ]

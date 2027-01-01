@@ -5050,5 +5050,27 @@
         "id": "N3rA8O9ePyQ"
       }
     }
+  },
+  "c63b89b5cd01be8943da001966adaf8a61b9b3794d0d9521d476890ced572782": {
+    "source_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1186611257459425",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "requires_review",
+        "container_id": "18142361962807797",
+        "phase": "upload"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "requires_review"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "vW1ksB9W-B8"
+      }
+    }
   }
 }
