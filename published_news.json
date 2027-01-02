@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/21/chatgpt-espacios-colaborativos-plus-openai",
-    "link": "wwwhatsnew.com/2026/11/21/chatgpt-espacios-colaborativos-plus-openai",
-    "title": "ChatGPT lleva sus espacios colaborativos a los usuarios Plus, antes reservados a los planes caros",
-    "date": "2026-11-21T13:01:52.692Z",
-    "channel": "fb_article"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/21/gemini-importar-historial-conversaciones-otras-apps-ia",
     "link": "wwwhatsnew.com/2026/11/21/gemini-importar-historial-conversaciones-otras-apps-ia",
     "title": "Gemini ya deja importar tu historial de otras apps de IA para no empezar de cero",
@@ -1398,5 +1391,12 @@
     "title": "2026 in LLMs: The year of tools in a loop",
     "date": "2027-01-02T07:39:19.221Z",
     "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2027/01/02/river-ai-river-1-base-modelo-abierto-cuatro-personas-coste-entrenamiento",
+    "link": "https://wwwhatsnew.com/2027/01/02/river-ai-river-1-base-modelo-abierto-cuatro-personas-coste-entrenamiento/",
+    "title": "River AI afirma haber entrenado con cuatro personas uno de los mayores modelos abiertos de IA y cifra el cómputo en 7,5 millones de dólares",
+    "date": "2027-01-02T13:01:11.724Z",
+    "channel": "fb_article"
   }
 ]
