@@ -1,12 +1,5 @@
 [
   {
-    "url": "xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-ia-podria-comprimir-siglo-progreso-medico-decada",
-    "link": "xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-ia-podria-comprimir-siglo-progreso-medico-decada",
-    "title": "Dario Amodei, CEO de Anthropic: “La IA podría comprimir un siglo de progreso médico en una década”",
-    "date": "2026-11-21T08:07:59.203Z",
-    "channel": "video_news"
-  },
-  {
     "url": "wwwhatsnew.com/2026/11/21/chatgpt-espacios-colaborativos-plus-openai",
     "link": "wwwhatsnew.com/2026/11/21/chatgpt-espacios-colaborativos-plus-openai",
     "title": "ChatGPT lleva sus espacios colaborativos a los usuarios Plus, antes reservados a los planes caros",
@@ -1397,6 +1390,13 @@
     "link": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
     "title": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
     "date": "2027-01-02T01:02:47.461Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "simonwillison.net/2027/jan/1/2026-in-llms",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "date": "2027-01-02T07:39:19.221Z",
     "channel": "video_news"
   }
 ]

@@ -5144,5 +5144,30 @@
         "id": "7aKyUa4OtGM"
       }
     }
+  },
+  "48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2": {
+    "source_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "targets": {
+      "facebook:217934242951793": {
+        "status": "published",
+        "id": "1747137417126681",
+        "phase": "processing"
+      },
+      "instagram:17841424233889613": {
+        "status": "published",
+        "container_id": "18142638721807797",
+        "phase": "publishing",
+        "id": "18173266060528878"
+      },
+      "tiktok:8ae9c09e8226580e": {
+        "status": "submitted",
+        "id": "v_inbox_file~v2.7726112870978570258",
+        "mode": "INBOX_DRAFT"
+      },
+      "youtube:ba38a6553be0ca42": {
+        "status": "published",
+        "id": "Wx_qaq0mQzQ"
+      }
+    }
   }
 }
