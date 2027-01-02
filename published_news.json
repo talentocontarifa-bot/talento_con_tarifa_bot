@@ -1,12 +1,5 @@
 [
   {
-    "url": "wwwhatsnew.com/2026/11/21/openai-dots-agentes-autonomos-chatgpt-plus-prueba",
-    "link": "wwwhatsnew.com/2026/11/21/openai-dots-agentes-autonomos-chatgpt-plus-prueba",
-    "title": "OpenAI empieza a abrir sus agentes autónomos Dots a los usuarios de ChatGPT Plus",
-    "date": "2026-11-21T01:03:01.314Z",
-    "channel": "video_news"
-  },
-  {
     "url": "xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-ia-podria-comprimir-siglo-progreso-medico-decada",
     "link": "xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-ia-podria-comprimir-siglo-progreso-medico-decada",
     "title": "Dario Amodei, CEO de Anthropic: “La IA podría comprimir un siglo de progreso médico en una década”",
@@ -1397,6 +1390,13 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "date": "2027-01-01T21:36:23.221Z",
+    "channel": "video_news"
+  },
+  {
+    "url": "wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores",
+    "link": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+    "title": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
+    "date": "2027-01-02T01:02:47.461Z",
     "channel": "video_news"
   }
 ]
